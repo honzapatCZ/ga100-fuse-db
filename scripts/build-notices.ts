@@ -1,4 +1,4 @@
-import {mkdir,readFile,readdir,writeFile} from 'node:fs/promises';
+import {cp,mkdir,readFile,readdir,writeFile} from 'node:fs/promises';
 import {join,relative,resolve} from 'node:path';
 
 type LockedPackage={version?:string;dev?:boolean;devOptional?:boolean;link?:boolean};
@@ -29,6 +29,7 @@ export async function buildNotices(root=process.cwd()){
   const files=['LICENSE','README.md','CONTRIBUTING.md','CODE_OF_CONDUCT.md','SECURITY.md','SUPPORT.md','ACCESSIBILITY.md','THIRD_PARTY_NOTICES.md','CHANGELOG.md','GA100-FuseDB-Codex-Spec-v2.md',...(await readdir(join(root,'docs'))).filter(f=>f.endsWith('.md')).sort().map(f=>`docs/${f}`)];
   const docs=await Promise.all(files.map(async path=>[path,await readFile(join(root,path),'utf8')] as const));
   for(const [path,text] of docs){await mkdir(join(root,'public',path,'..'),{recursive:true});await writeFile(join(root,'public',path),text);}
+  await cp(join(root,'docs/assets'),join(root,'public/docs/assets'),{recursive:true});
   await writeFile(join(root,'public/THIRD_PARTY_LICENSES.txt'),notices);
   console.log('Generated runtime license notices and public community documentation');
 }

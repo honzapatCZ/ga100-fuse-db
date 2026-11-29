@@ -77,7 +77,7 @@ function App() {
   const loadExamples=()=>{const examples=byKind(db,'card').filter(c=>c.architecture===architecture).flatMap(c=>c.snapshotIds.map(id=>fromPublic(byKind(db,'snapshot').find(s=>s.id===id)!,c,db)));setSnapshots(examples);setActive(0);};
   const num=(n:number)=>decimal?String(n):`0x${n.toString(16).toUpperCase()}`;
   return <div className="app-shell">
-    <aside className="sidebar"><a className="brand" href="#/"><span className="brand-icon"><Cpu size={23}/></span><span>FuseDB<small>OPEN HARDWARE RESEARCH</small></span></a>
+    <aside className="sidebar"><a className="brand" href="#/" aria-label="FuseDB home"><span className="brand-icon brand-mark"><img src={`${base}brand/mark.svg`} alt="" width="40" height="40"/></span><span>FuseDB<small>OPEN HARDWARE RESEARCH</small></span></a>
       <label className="arch-label">Architecture<select value={architecture} onChange={e=>location.hash=routeFor(section==='entity'?'overview':section,e.target.value)}>{byKind(db,'architecture').map(a=><option key={a.id} value={a.id}>{a.name}</option>)}</select></label>
       <nav aria-label="Primary navigation">{nav.map(([id,text,Icon],i)=><React.Fragment key={id}>{[1,5,9].includes(i)&&<div className="nav-separator"/>}<a href={routeFor(id,architecture)} className={section===id?'active':''}><Icon size={17}/><span>{text}</span>{section===id&&<ChevronRight size={14}/>}</a></React.Fragment>)}</nav>
       <div className="sidebar-footer"><span className="online-dot"/> Static · browser-local analysis<p>Dataset {db.version} · schema {db.schemaVersion}</p><code title={build}>commit {build.slice(0,12)}</code></div>

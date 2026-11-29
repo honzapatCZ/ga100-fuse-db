@@ -16,6 +16,7 @@
     "data:check": "tsx scripts/build-data.ts --check",
     "data:summary": "tsx scripts/change-summary.ts",
     "notices:build": "tsx scripts/build-notices.ts",
+    "branding:build": "tsx scripts/build-branding.ts",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:e2e": "playwright test",

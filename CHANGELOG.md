@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+Added an original fuse-cell F mark, SVG/ICO/PNG browser icons, touch/launcher icons and a social preview. The app and README share the new branding. Rewrote the README around card analysis, exploration and contributions; moved technical setup and detailed source reviews into linked documentation.
+
 Physical fuses now default to mapped-field colors with a linked field legend and per-row bit strips. Hover/focus highlights primary, redundant and continuation rows together. Amber alternative-assignment hatching remains distinct from red disputed findings; record-region and capture-state modes remain available.
 
 Added community conduct, support, security-reporting and accessibility guidance; general issue forms; contributor licensing and review/release procedures. Pinned Actions to official commit SHAs, added weekly dependency-update PR configuration, CI timeouts and superseded-run cancellation, and aligned development on Node 24. Static builds now include full runtime dependency license texts and linked community documentation.

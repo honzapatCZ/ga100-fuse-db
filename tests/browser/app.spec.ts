@@ -2,6 +2,18 @@ import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import {syntheticMasks} from '../fixtures/card';
 
+test('branding assets load and launcher icons resolve relative to the site',async({page,request})=>{
+ await page.goto('/');
+ const logo=page.getByRole('link',{name:'FuseDB home'}).locator('img');
+ await expect(logo).toBeVisible();expect(await logo.evaluate((img:HTMLImageElement)=>img.complete&&img.naturalWidth>0)).toBe(true);
+ for(const selector of ['link[rel="icon"][type="image/svg+xml"]','link[rel="shortcut icon"]','link[rel="apple-touch-icon"]']){
+  const href=await page.locator(selector).getAttribute('href');expect((await request.get(new URL(href!,page.url()).href)).ok()).toBe(true);
+ }
+ const manifestURL=new URL((await page.locator('link[rel="manifest"]').getAttribute('href'))!,page.url());
+ const manifest=await(await request.get(manifestURL.href)).json();expect(manifest.name).toBe('GA100 FuseDB');
+ for(const icon of manifest.icons)expect((await request.get(new URL(icon.src,manifestURL).href)).ok()).toBe(true);
+});
+
 test('physical field colors show slices, alternatives and source context in both themes',async({page})=>{
  await page.goto('/#/ga100/physical?row=34');
  await expect(page.getByRole('combobox',{name:'Physical color mode'})).toHaveValue('field');

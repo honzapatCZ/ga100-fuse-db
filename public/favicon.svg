@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>FuseDB</title>
+  <rect width="64" height="64" rx="14" fill="#0d1311"/>
+  <path d="M19 45V19H45M19 32H32" fill="none" stroke="#557a50" stroke-width="2"/>
+  <g fill="#a8e695">
+    <rect x="14" y="14" width="10" height="10" rx="1"/>
+    <rect x="27" y="14" width="10" height="10" rx="1"/>
+    <rect x="14" y="27" width="10" height="10" rx="1"/>
+    <rect x="27" y="27" width="10" height="10" rx="1"/>
+    <rect x="14" y="40" width="10" height="10" rx="1"/>
+  </g>
+  <rect x="41" y="15" width="8" height="8" rx=".5" fill="#0d1311" stroke="#a8e695" stroke-width="2"/>
+</svg>

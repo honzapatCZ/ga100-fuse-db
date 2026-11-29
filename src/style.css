@@ -99,3 +99,6 @@ p a{ text-decoration:underline; text-underline-offset:3px } .sidebar nav{min-hei
 .physical-row.field-highlight{outline:2px solid var(--text);outline-offset:-2px;box-shadow:0 0 0 1px var(--text)}
 .physical-row.map-muted{opacity:1;background:var(--bg);color:var(--muted);border-color:var(--border)}
 .physical-row.map-muted .physical-color-strip{opacity:.3}
+.brand-icon.brand-mark{padding:0;border:0;background:none;border-radius:0}
+.brand-mark img{display:block;width:40px;height:40px}
+@media(max-width:700px){.brand-mark img{width:34px;height:34px}}

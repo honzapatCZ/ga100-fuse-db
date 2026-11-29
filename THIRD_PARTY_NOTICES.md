@@ -2,6 +2,8 @@
 
 All imported factual claims link to their authors and exact source locators in `data/architectures/ga100/sources/` and `evidence/`. This project does not claim ownership of those findings. Original source licenses/reuse restrictions are recorded independently. No upstream programming/control code, proprietary header, firmware, real-card dump or full article is bundled.
 
+The FuseDB fuse-cell mark, banner and social-preview artwork are original project assets under the MIT license. The README application screenshot uses built-in fictional observations; it is not a real-card result or experimental evidence. No vendor logo is used.
+
 Source priorities: Kate Land's blog and GA100VFI; kprinssu/ga100-ff-tools (including credited xPatrik research); portz3r0/pico-ga100vfi-console and contributors; sayhellotojungle/cmp170hx-ffcalc; CMP Wiki contributors and cited lab reports; NVIDIA open-gpu-kernel-modules.
 
 Additional factual research summaries credit ahnguyen17 and capture contributors (ga100-fuse-re), Petri Krohn (Allspark, hosted by darkmaniac7), and Kate Land's historical register-address catalog preserved in xPatrik's public CMPGlitch archive. Sources without an identified redistribution license contribute factual coordinates and brief original summaries only. No upstream articles, programs or captures are redistributed.
