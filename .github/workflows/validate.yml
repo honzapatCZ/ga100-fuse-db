@@ -2,7 +2,7 @@ name: Validate database and application
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [master]
 permissions:
   contents: read
 concurrency:

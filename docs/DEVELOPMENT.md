@@ -27,7 +27,7 @@ For production browser checks, run `PLAYWRIGHT_PRODUCTION=1 npm run test:e2e` on
 
 Dev and production builds also run `notices:build` to mirror community documentation and full runtime dependency license texts into `public/`. These outputs are ignored; edit their root/docs sources instead. The app footer links to help and licensing without replacing an in-memory card session.
 
-The normalized database uses a content SHA-256 revision to stay reproducible before a Git commit exists. `data/build.json` identifies the exact deployed Git commit; CI uses `GITHUB_SHA`. The UI shows deployment commit and release, and downloadable build metadata binds them together. Local uncommitted builds say `uncommitted`, not an invented commit.
+The normalized database uses a content SHA-256 revision to stay reproducible before a Git commit exists. CI records the deployed `GITHUB_SHA` in `data/build.json`. Local builds identify the checkout commit when one exists, or `uncommitted` before the first commit; a local build can include uncommitted changes. The content digest identifies the normalized database separately from that checkout provenance.
 
 ## Static deployment
 
