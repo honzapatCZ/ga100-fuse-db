@@ -1,0 +1,22 @@
+schemaVersion: 1
+id: ga100.reg.nvlink_disable
+architecture: ga100
+kind: register
+evidenceIds:
+  - ev.tools-fields
+name: NV_FUSE_OPT_NVLINK_DISABLE
+aliases:
+  - nvlink_disable
+  - NVLINK_DISABLE
+  - OPT_NVLINK_DISABLE
+address: "0x00820684"
+width: 32
+access: null
+fields:
+  - name: DATA
+    bits:
+      lo: 0
+      hi: 2
+    fieldId: ga100.nvlink_disable
+    values: {}
+note: Observed register values do not establish functional behavior or physical fuse placement.

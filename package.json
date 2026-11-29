@@ -1,0 +1,44 @@
+{
+  "name": "ga100-fusedb",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "predev": "npm run data:build && npm run notices:build",
+    "pretest": "npm run data:build",
+    "pretypecheck": "npm run data:build",
+    "dev": "vite --host 127.0.0.1",
+    "data:build": "tsx scripts/build-data.ts",
+    "data:check": "tsx scripts/build-data.ts --check",
+    "data:summary": "tsx scripts/change-summary.ts",
+    "notices:build": "tsx scripts/build-notices.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "build": "npm run data:build && npm run notices:build && tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "yaml": "^2.8.1",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.2.0",
+    "vitest": "^5.1.2"
+  }
+}

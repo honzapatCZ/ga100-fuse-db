@@ -1,0 +1,14 @@
+schemaVersion: 1
+id: ga100.region.ff
+architecture: ga100
+kind: region
+evidenceIds:
+  - ev.blog-layout
+  - ev.wiki-boundary
+name: ff
+macro: main
+start: 222
+end: 486
+classification: FF
+layout: common
+note: Common uncontested FF range; appending requires a captured boundary and complete baseline.

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ev.blog-fields
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.kate-blog
+locator: "Fuseless fuses: inferred FF location table"
+url: https://blog.kate.land/posts/using-voltage-glitching-to-unlock-the-a100/#fuseless-fuses
+date: null
+author: Kate Land
+supports: []
+refutes: []
+note: Inferred logical mappings, not an official silicon layout.
+originalLabel: inferred
+originId: origin.kate-ff

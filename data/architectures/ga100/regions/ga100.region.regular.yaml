@@ -1,0 +1,14 @@
+schemaVersion: 1
+id: ga100.region.regular
+architecture: ga100
+kind: region
+evidenceIds:
+  - ev.blog-layout
+  - ev.wiki-boundary
+name: regular
+macro: main
+start: 0
+end: 221
+classification: regular
+layout: main
+note: Physical option and defect data; mappings are incomplete.

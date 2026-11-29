@@ -1,0 +1,23 @@
+schemaVersion: 1
+id: ga100.reg.tpc_gpc2_disable
+architecture: ga100
+kind: register
+evidenceIds:
+  - ev.tools-fields
+name: NV_FUSE_OPT_TPC_GPC2_DISABLE
+aliases:
+  - tpc_gpc2_disable
+  - TPC_GPC2_DISABLE
+  - OPT_TPC_GPC2_DISABLE
+  - OPT_TPC_DISABLE_GPC2
+address: "0x00820768"
+width: 32
+access: null
+fields:
+  - name: DATA
+    bits:
+      lo: 0
+      hi: 7
+    fieldId: ga100.tpc_gpc2_disable
+    values: {}
+note: Observed register values do not establish functional behavior or physical fuse placement.

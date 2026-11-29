@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ev.calc-format
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.ffcalc
+locator: "ffcalc/dump.py: normalize_rows, normalize_words, load_dump"
+url: https://github.com/sayhellotojungle/cmp170hx-ffcalc/blob/8242bfef696aa92e759238778f9836e06f26ee7f/ffcalc/dump.py#L109-L188
+date: null
+author: sayhellotojungle
+supports: []
+refutes: []
+note: ff_rows is an object with integer or hex-string values; option_words and info are named
+  numeric maps.
+originalLabel: null
+originId: origin.kate-ff

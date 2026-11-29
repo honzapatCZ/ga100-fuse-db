@@ -1,0 +1,13 @@
+schemaVersion: 1
+id: source.cmp-wiki
+architecture: ga100
+kind: source
+evidenceIds: []
+title: CMP Wiki fuse reference
+url: https://cmp.wiki/w/index.php?title=Fuse_reference:_every_field_and_how_to_compute_it&oldid=2596
+revision: oldid=2596; SHA256 567D2CAEB9195D76198184AE631F533293142F64F89A67F56BDD7AE6CF368CD8
+retrievedAt: 2026-11-29
+author: CMP Wiki contributors; darkmaniac7 lab notes
+license: Reuse terms not established during this import
+redistribution: Paraphrased facts and direct links only; wiki summaries are not independent experiments.
+originId: origin.wiki-lab

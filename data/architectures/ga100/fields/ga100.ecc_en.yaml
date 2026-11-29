@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ga100.ecc_en
+architecture: ga100
+kind: field
+evidenceIds: []
+name: ECC_EN
+aliases:
+  - ecc_en
+  - NV_FUSE_OPT_ECC_EN
+category: memory.ecc
+description: ECC option, readout, provisioning and functioning error correction are separate claims.
+tags:
+  - memory
+  - research
+unknowns:
+  - Physical interpretation contested. Functional ECC cannot be established from this bit.

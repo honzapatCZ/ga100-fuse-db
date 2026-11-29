@@ -1,0 +1,38 @@
+schemaVersion: 1
+id: ga100.improve.control
+architecture: ga100
+kind: improvement
+evidenceIds:
+  - ev.pico-fpf
+title: Program-enable control option
+fieldIds:
+  - ga100.enable_fuse_program
+tags:
+  - enable_fuse_program
+policy:
+  classification: discouraged
+  rationale: Access-control changes have no established improvement benefit. No comparable functional
+    experiments imported.
+  goals:
+    - research
+  reviewedAt: null
+  minIndependentTests: 2
+scope:
+  skuIds:
+    - cmp170hx-8gb
+  board: null
+  firmware: null
+  driver: null
+  conditions: CMP 170HX 8GB only; matching captured baseline required.
+requires: []
+conflictsWith: []
+desired: []
+prerequisites: []
+recipeIds:
+  - ga100.recipe.control
+experimentIds: []
+verificationCriteria:
+  - Cold-boot option readback compared against this same baseline.
+  - Independent functional test under recorded firmware, driver, temperature and workload conditions.
+tradeoffs:
+  - Permanent OTP allocation is irreversible; bit readback is not a health test.

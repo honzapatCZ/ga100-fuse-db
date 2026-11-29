@@ -1,0 +1,14 @@
+schemaVersion: 1
+id: source.wiki-archive
+architecture: ga100
+kind: source
+evidenceIds: []
+title: "CMP Wiki: CMPGlitch fuse research archive"
+url: https://cmp.wiki/w/index.php?title=CMPGlitch_fuse_research_archive&oldid=1902
+revision: oldid=1902; SHA256 6eb81a7cfb0f665ede56bd82f0ce700dc2ba4962963b9746a6ab20057ce76b81
+retrievedAt: 2026-11-29
+author: CMP Wiki contributors and individually attributed reports
+license: Reuse terms not established during import
+redistribution: Only attributed factual summaries and source links are published. Raw crawl is
+  private research cache.
+originId: origin.wiki-lab

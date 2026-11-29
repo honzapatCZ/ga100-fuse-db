@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ga100.vgx_en
+architecture: ga100
+kind: field
+evidenceIds:
+  - ev.allspark-columns
+name: VGX_EN
+aliases: []
+category: control.research
+description: Reported column position; vGPU functionality depends on software and licensing.
+tags:
+  - OTP
+  - research
+unknowns:
+  - Control polarity, functional effect and card-specific prerequisites remain
+    unresolved.

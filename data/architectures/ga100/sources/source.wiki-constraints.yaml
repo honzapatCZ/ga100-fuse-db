@@ -1,0 +1,14 @@
+schemaVersion: 1
+id: source.wiki-constraints
+architecture: ga100
+kind: source
+evidenceIds: []
+title: "CMP Wiki: Unlock without bricking"
+url: https://cmp.wiki/w/index.php?title=Unlock_without_bricking&oldid=2674
+revision: oldid=2674; SHA256 d759e02dc6dc00ed446d92df21b9a635ef1a3128c573a12124aecc2f2af7d90f
+retrievedAt: 2026-11-29
+author: CMP Wiki contributors and individually attributed reports
+license: Reuse terms not established during import
+redistribution: Only attributed factual summaries and source links are published. Raw crawl is
+  private research cache.
+originId: origin.wiki-lab

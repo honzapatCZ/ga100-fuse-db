@@ -1,0 +1,23 @@
+schemaVersion: 1
+id: ga100.claim.media.bit371
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.calc-fields
+fieldId: ga100.nvjpg_ofa_pair
+confidence: reported
+location:
+  space: chain
+  chain: 1
+  bits:
+    lo: 371
+    hi: 371
+polarity: unknown
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: No functional guarantee; mapping scope only.
+conflictsWith: []
+note: Logical chain location is independent of MMIO and physical row coordinates.

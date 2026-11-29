@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ev.tools-pcie
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.ff-tools
+locator: "planner/ffcard.py: PCIE, PCIE_REGISTERS; SOURCES.md supplied research"
+url: https://github.com/kprinssu/ga100-ff-tools/blob/594e83ddd336469aea303d466d0c1d2a1edb2d05/planner/ffcard.py#L65-L80
+date: null
+author: kprinssu; xPatrik credited for supplied research
+supports: []
+refutes: []
+note: Four dies are reported in aggregate. Named independent tester identities and comparable raw
+  captures are unavailable here; count one report.
+originalLabel: proven on four dies
+originId: origin.xpatrik-pcie

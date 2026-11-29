@@ -1,0 +1,14 @@
+schemaVersion: 1
+id: source.wiki-ecc
+architecture: ga100
+kind: source
+evidenceIds: []
+title: "CMP Wiki: ECC"
+url: https://cmp.wiki/w/index.php?title=ECC&oldid=2590
+revision: oldid=2590; SHA256 661a739c79d35a0f893a0e9431d8d50f30e30eb9848b8b4c3201e0139be90f1c
+retrievedAt: 2026-11-29
+author: CMP Wiki contributors and individually attributed reports
+license: Reuse terms not established during import
+redistribution: Only attributed factual summaries and source links are published. Raw crawl is
+  private research cache.
+originId: origin.wiki-lab

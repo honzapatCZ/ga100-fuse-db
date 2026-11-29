@@ -1,0 +1,41 @@
+schemaVersion: 1
+id: ga100.claim.fbio_defective.otp444.red
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.ffcalc-hardrows
+fieldId: ga100.fbio_defective
+confidence: inferred
+location:
+  space: physical
+  macro: main
+  row: 27
+  bits:
+    lo: 28
+    hi: 31
+  relationship: redundant
+  fieldBits:
+    lo: 0
+    hi: 3
+  continuation:
+    - row: 29
+      bits:
+        lo: 0
+        hi: 19
+      fieldBits:
+        lo: 4
+        hi: 23
+polarity: value
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: Reported GA100/CMP sample-derived mapping only; not a functional
+    guarantee or a universal factory value.
+conflictsWith:
+  - ga100.claim.fbio_defective.otp468.red
+  - ga100.claim.fbio_defective.otp502.red
+note: "Upstream alias: candidate slot assignment, not a settled location. Equal
+  sample values cannot identify which field owns this slot. Alternatives are
+  retained; no automatic selection or programming."

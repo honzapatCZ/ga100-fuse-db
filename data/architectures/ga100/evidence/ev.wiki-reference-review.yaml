@@ -1,0 +1,17 @@
+schemaVersion: 1
+id: ev.wiki-reference-review
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.cmp-wiki
+locator: "Fuse_reference:_every_field_and_how_to_compute_it: How sure each entry is; Which fields
+  for which goal; How the fuses work; The rule for every floorsweep target"
+url: https://cmp.wiki/w/index.php?title=Fuse_reference:_every_field_and_how_to_compute_it&oldid=2596
+date: null
+author: CMP Wiki contributors
+supports: []
+refutes: []
+note: Reviewed field relationships and explicit distinction between Lab, Upstream, Community and
+  Contested reports.
+originalLabel: See original per-entry Lab / Upstream / Community labels
+originId: origin.wiki-lab

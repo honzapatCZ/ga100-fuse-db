@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ev.calc-fields
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.ffcalc
+locator: "ffcalc/optionmap.py: FIELDS; hardrows.py: FBP_ROW, FBP_BIT0"
+url: https://github.com/sayhellotojungle/cmp170hx-ffcalc/blob/8242bfef696aa92e759238778f9836e06f26ee7f/ffcalc/optionmap.py#L62-L201
+date: null
+author: sayhellotojungle
+supports: []
+refutes: []
+note: Expanded media and PCIe catalog. NVJPG/OFA assignment remains unresolved. FF end is derived
+  from IFF_RECORD in this revision.
+originalLabel: null
+originId: origin.kate-ff

@@ -1,0 +1,13 @@
+schemaVersion: 1
+id: source.ga100-fuse-re
+architecture: ga100
+kind: source
+evidenceIds: []
+title: GA100 fuse reverse-engineering observations
+url: https://github.com/ahnguyen17/ga100-fuse-re
+revision: 74dfb1666e35d87c9460c99c8d209330700a5aee
+retrievedAt: 2026-11-29
+author: ahnguyen17 and credited capture contributors
+license: No license identified at reviewed revision; factual summaries only
+redistribution: No source code, raw captures or bulk prose redistributed.
+originId: origin.ahn-fuse-re

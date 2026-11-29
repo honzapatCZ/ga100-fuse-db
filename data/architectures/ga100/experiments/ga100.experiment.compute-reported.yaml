@@ -1,0 +1,39 @@
+schemaVersion: 1
+id: ga100.experiment.compute-reported
+architecture: ga100
+kind: experiment
+evidenceIds:
+  - ev.lab-results
+testerId: tester.darkmaniac7-lab
+originId: origin.wiki-lab
+cardIds: []
+snapshotIds: []
+fieldIds:
+  - ga100.tpc_gpc0_disable
+  - ga100.tpc_gpc1_disable
+  - ga100.tpc_gpc2_disable
+  - ga100.tpc_gpc3_disable
+  - ga100.tpc_gpc4_disable
+  - ga100.tpc_gpc5_disable
+  - ga100.tpc_gpc6_disable
+  - ga100.tpc_gpc7_disable
+  - ga100.pes_disable
+  - ga100.gpc_disable
+scope:
+  skuIds:
+    - cmp170hx-8gb
+  board: null
+  firmware: null
+  driver: null
+  conditions: CMP 170HX 8GB; cold card-specific observations and a complete, unambiguous FF region. No
+    health or functional outcome is inferred.
+conditions: Primary lab reports several 8GB cards after cold boot, with card-specific defect masks.
+  Firmware/driver/host conditions differ; this remains one tester report.
+before: null
+after: null
+testKind: functional
+functionalTest: Reported post-cold-boot compute counts and workload context; runtime RECONFIG
+  changes counts separately.
+outcome: reported_working
+comparableKey: compute-reported-scope
+independent: true

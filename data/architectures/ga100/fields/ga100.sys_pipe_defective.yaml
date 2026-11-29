@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ga100.sys_pipe_defective
+architecture: ga100
+kind: field
+evidenceIds: []
+name: SYS_PIPE_DEFECTIVE
+aliases:
+  - sys_pipe_defective
+  - NV_FUSE_OPT_SYS_PIPE_DEFECTIVE
+category: defect
+description: Card-specific SYS_PIPE defect observation. Never substitute another card's mask.
+tags:
+  - defect
+  - research
+unknowns: []

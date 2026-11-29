@@ -1,0 +1,30 @@
+schemaVersion: 1
+id: ga100.experiment.pcie-tools
+architecture: ga100
+kind: experiment
+evidenceIds:
+  - ev.tools-pcie
+testerId: tester.ff-tools-report
+originId: origin.xpatrik-pcie
+cardIds: []
+snapshotIds: []
+fieldIds:
+  - ga100.pcie_gen4_disable
+  - ga100.boot_gen23_disable
+  - ga100.boot_gen3_disable
+scope:
+  skuIds:
+    - cmp170hx-8gb
+  board: null
+  firmware: null
+  driver: null
+  conditions: CMP 170HX 8GB only; matching captured baseline required.
+conditions: Aggregated four-die report; raw card identities and environmental metadata not
+  independently available.
+before: null
+after: null
+functionalTest: PCIe changes reported confirmed on additional dies; no universally applicable
+  performance guarantee.
+outcome: reported_working
+comparableKey: pcie-speed-gates
+independent: true

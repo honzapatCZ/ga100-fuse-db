@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ev.wiki-ecc
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.cmp-wiki
+locator: "Column fuses: ECC and row remapper; Contested paragraph"
+url: https://cmp.wiki/w/index.php?title=Fuse_reference:_every_field_and_how_to_compute_it&oldid=2596#Column_fuses:_ECC,_row_remapper,_FP64,_vGPU,_OpenGL,_TTU
+date: null
+author: CMP Wiki contributors; darkmaniac7 lab notes
+supports: []
+refutes: []
+note: The ECC row interpretation and effects are contested. An asserted option bit is not proof of
+  functioning error correction.
+originalLabel: Contested
+originId: origin.wiki-lab

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ga100.fbio_defective
+architecture: ga100
+kind: field
+evidenceIds: []
+name: FBIO_DEFECTIVE
+aliases:
+  - fbio_defective
+  - NV_FUSE_OPT_FBIO_DEFECTIVE
+category: defect
+description: Card-specific FBIO defect observation. Never substitute another card's mask.
+tags:
+  - defect
+  - research
+unknowns: []

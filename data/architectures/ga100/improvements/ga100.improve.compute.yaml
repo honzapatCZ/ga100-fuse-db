@@ -1,0 +1,151 @@
+schemaVersion: 1
+id: ga100.improve.compute
+architecture: ga100
+kind: improvement
+evidenceIds:
+  - ev.lab-results
+  - ev.lab-constraints
+  - ev.wiki-reference-review
+title: GPC / TPC compute floorsweep
+fieldIds:
+  - ga100.tpc_gpc0_disable
+  - ga100.tpc_gpc1_disable
+  - ga100.tpc_gpc2_disable
+  - ga100.tpc_gpc3_disable
+  - ga100.tpc_gpc4_disable
+  - ga100.tpc_gpc5_disable
+  - ga100.tpc_gpc6_disable
+  - ga100.tpc_gpc7_disable
+  - ga100.pes_disable
+  - ga100.gpc_disable
+tags:
+  - compute
+  - card-specific
+  - disable-to-defective
+policy:
+  classification: optional
+  rationale: Derive target disable masks from this card’s own defect observations. Optional offline
+    candidate analysis; no community recommendation, functional guarantee or physical health
+    inference.
+  goals:
+    - compute
+  reviewedAt: null
+  minIndependentTests: 1
+scope:
+  skuIds:
+    - cmp170hx-8gb
+  board: null
+  firmware: null
+  driver: null
+  conditions: CMP 170HX 8GB; cold card-specific observations and a complete, unambiguous FF region. No
+    health or functional outcome is inferred.
+requires: []
+conflictsWith: []
+desired:
+  - op: eq_observation
+    key: claim:ga100.claim.tpc_gpc0_disable.chain
+    other: register:ga100.reg.tpc_gpc0_defective
+  - op: eq_observation
+    key: claim:ga100.claim.tpc_gpc1_disable.chain
+    other: register:ga100.reg.tpc_gpc1_defective
+  - op: eq_observation
+    key: claim:ga100.claim.tpc_gpc2_disable.chain
+    other: register:ga100.reg.tpc_gpc2_defective
+  - op: eq_observation
+    key: claim:ga100.claim.tpc_gpc3_disable.chain
+    other: register:ga100.reg.tpc_gpc3_defective
+  - op: eq_observation
+    key: claim:ga100.claim.tpc_gpc4_disable.chain
+    other: register:ga100.reg.tpc_gpc4_defective
+  - op: eq_observation
+    key: claim:ga100.claim.tpc_gpc5_disable.chain
+    other: register:ga100.reg.tpc_gpc5_defective
+  - op: eq_observation
+    key: claim:ga100.claim.tpc_gpc6_disable.chain
+    other: register:ga100.reg.tpc_gpc6_defective
+  - op: eq_observation
+    key: claim:ga100.claim.tpc_gpc7_disable.chain
+    other: register:ga100.reg.tpc_gpc7_defective
+  - op: eq_observation
+    key: claim:ga100.claim.pes_disable.chain
+    other: register:ga100.reg.pes_defective
+  - op: eq_observation
+    key: claim:ga100.claim.gpc_disable.chain
+    other: register:ga100.reg.gpc_defective
+prerequisites:
+  - op: required
+    key: register:ga100.reg.tpc_gpc0_defective
+  - op: eq_observation
+    key: claim:ga100.claim.tpc_gpc0_disable.chain
+    other: register:ga100.reg.tpc_gpc0_disable
+  - op: required
+    key: register:ga100.reg.tpc_gpc1_defective
+  - op: eq_observation
+    key: claim:ga100.claim.tpc_gpc1_disable.chain
+    other: register:ga100.reg.tpc_gpc1_disable
+  - op: required
+    key: register:ga100.reg.tpc_gpc2_defective
+  - op: eq_observation
+    key: claim:ga100.claim.tpc_gpc2_disable.chain
+    other: register:ga100.reg.tpc_gpc2_disable
+  - op: required
+    key: register:ga100.reg.tpc_gpc3_defective
+  - op: eq_observation
+    key: claim:ga100.claim.tpc_gpc3_disable.chain
+    other: register:ga100.reg.tpc_gpc3_disable
+  - op: required
+    key: register:ga100.reg.tpc_gpc4_defective
+  - op: eq_observation
+    key: claim:ga100.claim.tpc_gpc4_disable.chain
+    other: register:ga100.reg.tpc_gpc4_disable
+  - op: required
+    key: register:ga100.reg.tpc_gpc5_defective
+  - op: eq_observation
+    key: claim:ga100.claim.tpc_gpc5_disable.chain
+    other: register:ga100.reg.tpc_gpc5_disable
+  - op: required
+    key: register:ga100.reg.tpc_gpc6_defective
+  - op: eq_observation
+    key: claim:ga100.claim.tpc_gpc6_disable.chain
+    other: register:ga100.reg.tpc_gpc6_disable
+  - op: required
+    key: register:ga100.reg.tpc_gpc7_defective
+  - op: eq_observation
+    key: claim:ga100.claim.tpc_gpc7_disable.chain
+    other: register:ga100.reg.tpc_gpc7_disable
+  - op: required
+    key: register:ga100.reg.pes_defective
+  - op: eq_observation
+    key: claim:ga100.claim.pes_disable.chain
+    other: register:ga100.reg.pes_disable
+  - op: required
+    key: register:ga100.reg.gpc_defective
+  - op: eq_observation
+    key: claim:ga100.claim.gpc_disable.chain
+    other: register:ga100.reg.gpc_disable
+  - op: live_units
+    key: register:ga100.reg.gpc_defective
+    childKeys:
+      - register:ga100.reg.tpc_gpc0_defective
+      - register:ga100.reg.tpc_gpc1_defective
+      - register:ga100.reg.tpc_gpc2_defective
+      - register:ga100.reg.tpc_gpc3_defective
+      - register:ga100.reg.tpc_gpc4_defective
+      - register:ga100.reg.tpc_gpc5_defective
+      - register:ga100.reg.tpc_gpc6_defective
+      - register:ga100.reg.tpc_gpc7_defective
+    childWidth: 8
+    groupedKey: register:ga100.reg.pes_defective
+    groupWidth: 3
+recipeIds:
+  - ga100.recipe.compute
+experimentIds:
+  - ga100.experiment.compute-reported
+verificationCriteria:
+  - Cold-boot readback must match this same card’s simulated targets and leave defect observations
+    unchanged.
+  - Validate each GPC/TPC under compute workloads. Runtime RECONFIG and throughput limits require
+    separate observations.
+tradeoffs:
+  - Permanent append-only OTP allocation is irreversible. Missing/conflicting masks block analysis.
+    Unrelated shared-block bits are preserved.

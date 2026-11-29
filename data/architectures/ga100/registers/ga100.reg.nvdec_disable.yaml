@@ -1,0 +1,22 @@
+schemaVersion: 1
+id: ga100.reg.nvdec_disable
+architecture: ga100
+kind: register
+evidenceIds:
+  - ev.nvidia-header
+name: NV_FUSE_OPT_NVDEC_DISABLE
+aliases:
+  - nvdec_disable
+  - NVDEC_DISABLE
+  - OPT_NVDEC_DISABLE
+address: "0x00820378"
+width: 32
+access: null
+fields:
+  - name: DATA
+    bits:
+      lo: 0
+      hi: 4
+    fieldId: ga100.nvdec_disable
+    values: {}
+note: Observed register values do not establish functional behavior or physical fuse placement.

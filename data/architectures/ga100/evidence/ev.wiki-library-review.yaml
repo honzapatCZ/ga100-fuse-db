@@ -1,0 +1,17 @@
+schemaVersion: 1
+id: ev.wiki-library-review
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.wiki-library
+locator: "Reference_library: Start here; The cmpunlocker GitHub is the first-party starting point;
+  The 170th Street GitBook is the community guide and FAQ; What the 170th Street GitBook covers"
+url: https://cmp.wiki/w/index.php?title=Reference_library&oldid=2650
+date: null
+author: CMP Wiki contributors
+supports: []
+refutes: []
+note: Reference library aggregates upstream sources; citation count does not establish independent
+  confirmation.
+originalLabel: See original per-entry Lab / Upstream / Community labels
+originId: origin.wiki-lab

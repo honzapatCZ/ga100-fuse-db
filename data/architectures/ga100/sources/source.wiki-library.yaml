@@ -1,0 +1,14 @@
+schemaVersion: 1
+id: source.wiki-library
+architecture: ga100
+kind: source
+evidenceIds: []
+title: "CMP Wiki: Reference library"
+url: https://cmp.wiki/w/index.php?title=Reference_library&oldid=2650
+revision: oldid=2650; SHA256 3efae9a1d369b48b49f9404effdfa65aa660db11a3788bfc848174695b201784
+retrievedAt: 2026-11-29
+author: CMP Wiki contributors and individually attributed reports
+license: Reuse terms not established during import
+redistribution: Only attributed factual summaries and source links are published. Raw crawl is
+  private research cache.
+originId: origin.wiki-lab

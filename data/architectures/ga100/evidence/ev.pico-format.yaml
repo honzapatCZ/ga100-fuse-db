@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ev.pico-format
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.pico
+locator: "host/ga100vfi/fusedump.py: dump_card, lines 338-468"
+url: https://github.com/portz3r0/pico-ga100vfi-console/blob/11eb41f7fc2477c01556ad1fc7d5a94b8e72e490/host/ga100vfi/fusedump.py#L338-L468
+date: null
+author: portz3r0 and upstream contributors
+supports: []
+refutes: []
+note: Rows are a decimal-keyed object; shadow and status are register maps. TIMEOUT and null mean
+  unavailable.
+originalLabel: null
+originId: origin.kate-ff

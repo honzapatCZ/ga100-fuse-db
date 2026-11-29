@@ -1,0 +1,24 @@
+schemaVersion: 1
+id: ga100.claim.boot_gen23_disable.chain
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.calc-fields
+  - ev.tools-fields
+fieldId: ga100.boot_gen23_disable
+confidence: reported
+location:
+  space: chain
+  chain: 2
+  bits:
+    lo: 790
+    hi: 790
+polarity: set_disables
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: No functional guarantee; mapping scope only.
+conflictsWith: []
+note: Logical chain location is independent of MMIO and physical row coordinates.

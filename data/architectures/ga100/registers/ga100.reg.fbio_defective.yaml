@@ -1,0 +1,22 @@
+schemaVersion: 1
+id: ga100.reg.fbio_defective
+architecture: ga100
+kind: register
+evidenceIds:
+  - ev.pico-fields
+name: NV_FUSE_OPT_FBIO_DEFECTIVE
+aliases:
+  - fbio_defective
+  - FBIO_DEFECTIVE
+  - FBIO_DEFECTIVE
+address: "0x008205D4"
+width: 32
+access: null
+fields:
+  - name: DATA
+    bits:
+      lo: 0
+      hi: 23
+    fieldId: ga100.fbio_defective
+    values: {}
+note: Observed register values do not establish functional behavior or physical fuse placement.

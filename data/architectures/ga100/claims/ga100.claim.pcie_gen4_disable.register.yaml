@@ -1,0 +1,23 @@
+schemaVersion: 1
+id: ga100.claim.pcie_gen4_disable.register
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.tools-pcie
+fieldId: ga100.pcie_gen4_disable
+confidence: reported
+location:
+  space: register
+  registerId: ga100.reg.magic_d
+  bits:
+    lo: 25
+    hi: 25
+polarity: set_disables
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: No functional guarantee; mapping scope only.
+conflictsWith: []
+note: Logical chain location is independent of MMIO and physical row coordinates.

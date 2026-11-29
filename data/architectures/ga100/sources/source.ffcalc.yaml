@@ -1,0 +1,13 @@
+schemaVersion: 1
+id: source.ffcalc
+architecture: ga100
+kind: source
+evidenceIds: []
+title: cmp170hx-ffcalc
+url: https://github.com/sayhellotojungle/cmp170hx-ffcalc
+revision: 8242bfef696aa92e759238778f9836e06f26ee7f
+retrievedAt: 2026-11-29
+author: sayhellotojungle
+license: MIT
+redistribution: Factual mapping and format facts; no real-card dumps redistributed.
+originId: origin.kate-ff

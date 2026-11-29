@@ -1,0 +1,13 @@
+schemaVersion: 1
+id: source.kate-blog
+architecture: ga100
+kind: source
+evidenceIds: []
+title: "Kate Land: GA100 research"
+url: https://blog.kate.land/posts/using-voltage-glitching-to-unlock-the-a100/
+revision: 2026-11-10; SHA256 2901F79E1BDB3FB5D2A97F109498C24BC77C69CA4E81A7DD1A77887BE496300B
+retrievedAt: 2026-11-29
+author: Kate Land
+license: No explicit reuse license located
+redistribution: Links and paraphrased factual findings; no article or card dump redistributed.
+originId: origin.kate-ff

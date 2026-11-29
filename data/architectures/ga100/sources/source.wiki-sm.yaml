@@ -1,0 +1,14 @@
+schemaVersion: 1
+id: source.wiki-sm
+architecture: ga100
+kind: source
+evidenceIds: []
+title: "CMP Wiki: Full SM unlock"
+url: https://cmp.wiki/w/index.php?title=Full_SM_unlock&oldid=2595
+revision: oldid=2595; SHA256 643235d6f39d5e1df107ff69b6d67b9d3bc6b346a3368d946f3f2b5617282ef3
+retrievedAt: 2026-11-29
+author: CMP Wiki contributors and individually attributed reports
+license: Reuse terms not established during import
+redistribution: Only attributed factual summaries and source links are published. Raw crawl is
+  private research cache.
+originId: origin.wiki-lab

@@ -1,0 +1,23 @@
+schemaVersion: 1
+id: ga100.claim.ecc.readout
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.nvidia-header
+fieldId: ga100.ecc_en
+confidence: documented
+location:
+  space: register
+  registerId: ga100.reg.ecc_readout
+  bits:
+    lo: 16
+    hi: 16
+polarity: value
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: No functional guarantee; mapping scope only.
+conflictsWith: []
+note: ECC_DRAM readout bit, not an OTP programming recipe or proof of error correction.

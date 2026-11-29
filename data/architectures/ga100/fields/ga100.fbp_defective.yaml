@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ga100.fbp_defective
+architecture: ga100
+kind: field
+evidenceIds: []
+name: FBP_DEFECTIVE
+aliases:
+  - fbp_defective
+  - NV_FUSE_OPT_FBP_DEFECTIVE
+category: defect
+description: Card-specific FBP defect observation. Never substitute another card's mask.
+tags:
+  - defect
+  - research
+unknowns: []

@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ga100.nvjpg_ofa_pair
+architecture: ga100
+kind: field
+evidenceIds: []
+name: NVJPG / OFA unresolved pair
+aliases:
+  - nvjpg_ofa_pair
+  - NV_FUSE_OPT_NVJPG / OFA unresolved pair
+category: media
+description: Two reported bits are associated with the two engines; individual attribution is unresolved.
+tags:
+  - media
+  - research
+unknowns:
+  - Which engine corresponds to bit 146 and bit 371 has not been separated.

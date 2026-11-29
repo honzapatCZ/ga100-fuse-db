@@ -1,0 +1,19 @@
+schemaVersion: 1
+id: ga100.sm_ttu_en_control
+architecture: ga100
+kind: field
+evidenceIds:
+  - ev.allspark-columns
+  - ev.pico-fpf
+name: SM_TTU_EN_CONTROL
+aliases: []
+category: control.research
+description: Pico calls this SM_TTU_EN_CONTROL; Allspark describes
+  FEATURE_READOUT bit 9 clearing/poison. Semantic equivalence and permanent PLM
+  effects remain unproven.
+tags:
+  - OTP
+  - research
+unknowns:
+  - Control polarity, functional effect and card-specific prerequisites remain
+    unresolved.

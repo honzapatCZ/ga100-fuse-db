@@ -1,0 +1,28 @@
+schemaVersion: 1
+id: ga100.claim.tpc_gpc2_defective.otp363.pri
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.ffcalc-hardrows
+fieldId: ga100.tpc_gpc2_defective
+confidence: reported
+location:
+  space: physical
+  macro: main
+  row: 22
+  bits:
+    lo: 11
+    hi: 18
+  relationship: primary
+polarity: value
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: Reported GA100/CMP sample-derived mapping only; not a functional
+    guarantee or a universal factory value.
+conflictsWith: []
+note: "Upstream located status: sample-derived hard-row position.
+  Primary/redundant relationship is a source convention, not proof of
+  authoritative copy or physical health. No programming recipe."

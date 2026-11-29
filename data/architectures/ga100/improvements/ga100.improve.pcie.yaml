@@ -1,0 +1,56 @@
+schemaVersion: 1
+id: ga100.improve.pcie
+architecture: ga100
+kind: improvement
+evidenceIds:
+  - ev.tools-pcie
+title: Review Gen4 and boot-policy gates
+fieldIds:
+  - ga100.pcie_gen4_disable
+  - ga100.boot_gen23_disable
+  - ga100.boot_gen3_disable
+tags:
+  - pcie_gen4_disable
+  - boot_gen23_disable
+  - boot_gen3_disable
+policy:
+  classification: optional
+  rationale: Source-backed candidate analysis under matching conditions; no community recommendation
+    or universal benefit is asserted.
+  goals:
+    - connectivity
+  reviewedAt: null
+  minIndependentTests: 1
+scope:
+  skuIds:
+    - cmp170hx-8gb
+  board: null
+  firmware: null
+  driver: null
+  conditions: CMP 170HX 8GB only; matching captured baseline required.
+requires: []
+conflictsWith: []
+desired:
+  - op: eq
+    key: claim:ga100.claim.pcie_gen4_disable.chain
+    value: "0x00000000"
+  - op: eq
+    key: claim:ga100.claim.boot_gen23_disable.chain
+    value: "0x00000000"
+  - op: eq
+    key: claim:ga100.claim.boot_gen3_disable.chain
+    value: "0x00000000"
+prerequisites:
+  - op: masked_eq
+    key: block:2:39
+    mask: "0x00000200"
+    value: "0x00000000"
+recipeIds:
+  - ga100.recipe.pcie
+experimentIds:
+  - ga100.experiment.pcie-tools
+verificationCriteria:
+  - Cold-boot option readback compared against this same baseline.
+  - Independent functional test under recorded firmware, driver, temperature and workload conditions.
+tradeoffs:
+  - Permanent OTP allocation is irreversible; bit readback is not a health test.

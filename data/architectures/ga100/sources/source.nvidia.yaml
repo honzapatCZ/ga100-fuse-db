@@ -1,0 +1,13 @@
+schemaVersion: 1
+id: source.nvidia
+architecture: ga100
+kind: source
+evidenceIds: []
+title: NVIDIA published GA100 fuse header
+url: https://github.com/NVIDIA/open-gpu-kernel-modules
+revision: 41595798880394d9c6fa5e76b37ffc1bc428cfb2
+retrievedAt: 2026-11-29
+author: NVIDIA CORPORATION & AFFILIATES
+license: MIT
+redistribution: Register facts extracted; NVIDIA copyright notice retained in THIRD_PARTY_NOTICES.md.
+originId: origin.nvidia

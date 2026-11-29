@@ -1,0 +1,27 @@
+schemaVersion: 1
+id: ga100.group.memory
+architecture: ga100
+kind: group
+evidenceIds:
+  - ev.pico-fields
+name: HBM floorsweep quartet
+fieldIds:
+  - ga100.fbio_disable
+  - ga100.fbpa_disable
+  - ga100.fbp_disable
+  - ga100.rop_l2_disable
+claimIds:
+  - ga100.claim.fbio_disable.chain
+  - ga100.claim.fbio_disable.register
+  - ga100.claim.fbpa_disable.chain
+  - ga100.claim.fbpa_disable.register
+  - ga100.claim.fbp_disable.chain
+  - ga100.claim.fbp_disable.register
+  - ga100.claim.rop_l2_disable.chain
+  - ga100.claim.rop_l2_disable.register
+tags:
+  - memory
+  - ga100
+  - evidence
+semantics: Paired partition masks must agree with card-specific defects. Shared blocks must preserve
+  other fields.

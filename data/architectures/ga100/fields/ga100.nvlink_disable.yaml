@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ga100.nvlink_disable
+architecture: ga100
+kind: field
+evidenceIds: []
+name: NVLINK_DISABLE
+aliases:
+  - nvlink_disable
+  - NV_FUSE_OPT_NVLINK_DISABLE
+category: connectivity.nvlink
+description: NVLINK_DISABLE option; keep this field distinct from defective and runtime status masks.
+tags:
+  - connectivity
+  - set-disables
+unknowns:
+  - No universal physical row assignment is inferred from this logical mapping.

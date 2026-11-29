@@ -1,0 +1,52 @@
+schemaVersion: 1
+id: ga100.recipe.hbm
+architecture: ga100
+kind: recipe
+evidenceIds:
+  - ev.lab-results
+  - ev.lab-constraints
+  - ev.wiki-reference-review
+improvementId: ga100.improve.hbm
+title: Derive FB DISABLE from this card’s DEFECTIVE masks
+mechanism: FF
+scope:
+  skuIds:
+    - cmp170hx-8gb
+  board: null
+  firmware: null
+  driver: null
+  conditions: CMP 170HX 8GB; cold card-specific observations and a complete, unambiguous FF region. No
+    health or functional outcome is inferred.
+preconditions: []
+operations:
+  - op: ff_edit
+    claimId: ga100.claim.fbio_disable.chain
+    value: null
+    fromObservation: register:ga100.reg.fbio_defective
+    protectObservation: register:ga100.reg.fbio_defective
+    order: 110
+  - op: ff_edit
+    claimId: ga100.claim.fbpa_disable.chain
+    value: null
+    fromObservation: register:ga100.reg.fbpa_defective
+    protectObservation: register:ga100.reg.fbpa_defective
+    order: 120
+  - op: ff_edit
+    claimId: ga100.claim.rop_l2_disable.chain
+    value: null
+    fromObservation: register:ga100.reg.rop_l2_defective
+    protectObservation: register:ga100.reg.rop_l2_defective
+    order: 130
+  - op: ff_edit
+    claimId: ga100.claim.fbp_disable.chain
+    value: null
+    fromObservation: register:ga100.reg.fbp_defective
+    protectObservation: register:ga100.reg.fbp_defective
+    order: 190
+risk: Offline manual-review candidate only. Physical health and board/driver prerequisites are not
+  established by masks.
+expectedEffects:
+  - Simulated option-mask readback equal to this same card’s defect mask; no measured functional
+    result or capacity is predicted.
+experimentIds:
+  - ga100.experiment.hbm-reported

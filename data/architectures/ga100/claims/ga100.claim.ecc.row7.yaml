@@ -1,0 +1,26 @@
+schemaVersion: 1
+id: ga100.claim.ecc.row7
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.pico-fpf
+  - ev.wiki-ecc
+fieldId: ga100.ecc_en
+confidence: contested
+location:
+  space: physical
+  macro: main
+  row: 7
+  bits:
+    lo: 28
+    hi: 28
+  relationship: redundant
+polarity: unknown
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: No functional guarantee; mapping scope only.
+conflictsWith: []
+note: Console labels this UNVERIFIED; conflicting wiki reports must remain visible.

@@ -1,0 +1,12 @@
+schemaVersion: 1
+id: ga100.observation.synthetic-pcie
+architecture: ga100
+kind: observation
+evidenceIds:
+  - ev.tools-pcie
+snapshotId: ga100.snapshot.synthetic-before
+experimentId: null
+fieldId: ga100.pcie_gen4_disable
+value: "0x00000001"
+result: Synthetic asserted gate bit for software verification only.
+context: Not functional evidence or a hardware experiment.

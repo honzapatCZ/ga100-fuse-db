@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ev.blog-control
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.kate-blog
+locator: "Hardware restrictions: Regular fuses"
+url: https://blog.kate.land/posts/using-voltage-glitching-to-unlock-the-a100/#hardware-restrictions
+date: null
+author: Kate Land
+supports: []
+refutes: []
+note: Program-enable option is described as bit 0 of rows 0 and 1. This is not a recommendation to
+  alter it.
+originalLabel: null
+originId: origin.kate-ff

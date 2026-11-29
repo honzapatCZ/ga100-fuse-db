@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ga100.nvlink_defective
+architecture: ga100
+kind: field
+evidenceIds: []
+name: NVLINK_DEFECTIVE
+aliases:
+  - nvlink_defective
+  - NV_FUSE_OPT_NVLINK_DEFECTIVE
+category: defect
+description: Card-specific NVLINK defect observation. Never substitute another card's mask.
+tags:
+  - defect
+  - research
+unknowns: []

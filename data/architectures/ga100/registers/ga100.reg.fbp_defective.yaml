@@ -1,0 +1,22 @@
+schemaVersion: 1
+id: ga100.reg.fbp_defective
+architecture: ga100
+kind: register
+evidenceIds:
+  - ev.pico-fields
+name: NV_FUSE_OPT_FBP_DEFECTIVE
+aliases:
+  - fbp_defective
+  - FBP_DEFECTIVE
+  - FBP_DEFECTIVE
+address: "0x008205CC"
+width: 32
+access: null
+fields:
+  - name: DATA
+    bits:
+      lo: 0
+      hi: 11
+    fieldId: ga100.fbp_defective
+    values: {}
+note: Observed register values do not establish functional behavior or physical fuse placement.

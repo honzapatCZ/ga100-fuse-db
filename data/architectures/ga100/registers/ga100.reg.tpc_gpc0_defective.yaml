@@ -1,0 +1,23 @@
+schemaVersion: 1
+id: ga100.reg.tpc_gpc0_defective
+architecture: ga100
+kind: register
+evidenceIds:
+  - ev.pico-fields
+name: NV_FUSE_OPT_TPC_GPC0_DEFECTIVE
+aliases:
+  - tpc_gpc0_defective
+  - TPC_GPC0_DEFECTIVE
+  - TPC_GPC0_DEFECTIVE
+  - TPC_DEFECTIVE_GPC0
+address: "0x008205C8"
+width: 32
+access: null
+fields:
+  - name: DATA
+    bits:
+      lo: 0
+      hi: 7
+    fieldId: ga100.tpc_gpc0_defective
+    values: {}
+note: Observed register values do not establish functional behavior or physical fuse placement.

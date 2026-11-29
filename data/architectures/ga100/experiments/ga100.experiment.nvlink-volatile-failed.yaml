@@ -1,0 +1,28 @@
+schemaVersion: 1
+id: ga100.experiment.nvlink-volatile-failed
+architecture: ga100
+kind: experiment
+evidenceIds:
+  - ev.wiki-nvlink-review
+testerId: tester.darkmaniac7-lab
+originId: origin.wiki-lab-nvlink-volatile
+cardIds: []
+snapshotIds: []
+fieldIds:
+  - ga100.nvlink_disable
+scope:
+  skuIds:
+    - cmp170hx-10gb
+  board: null
+  firmware: null
+  driver: null
+  conditions: Volatile 10GB test; board/clock prerequisites not established.
+conditions: Fuse option clear observed, no trained link reported. Different mechanism and card scope
+  from the 8GB report.
+before: null
+after: null
+testKind: functional
+functionalTest: Volatile disable clear did not establish NVLink training.
+outcome: reported_failed
+comparableKey: nvlink-volatile-10gb
+independent: true

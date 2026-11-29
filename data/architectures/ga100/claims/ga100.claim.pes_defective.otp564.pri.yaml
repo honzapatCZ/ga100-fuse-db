@@ -1,0 +1,39 @@
+schemaVersion: 1
+id: ga100.claim.pes_defective.otp564.pri
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.ffcalc-hardrows
+fieldId: ga100.pes_defective
+confidence: reported
+location:
+  space: physical
+  macro: main
+  row: 34
+  bits:
+    lo: 20
+    hi: 31
+  relationship: primary
+  fieldBits:
+    lo: 0
+    hi: 11
+  continuation:
+    - row: 36
+      bits:
+        lo: 0
+        hi: 11
+      fieldBits:
+        lo: 12
+        hi: 23
+polarity: value
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: Reported GA100/CMP sample-derived mapping only; not a functional
+    guarantee or a universal factory value.
+conflictsWith: []
+note: "Upstream located status: sample-derived hard-row position.
+  Primary/redundant relationship is a source convention, not proof of
+  authoritative copy or physical health. No programming recipe."

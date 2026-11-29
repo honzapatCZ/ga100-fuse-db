@@ -1,0 +1,19 @@
+schemaVersion: 1
+id: ev.pico-iff-examples
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.pico
+url: https://github.com/portz3r0/pico-ga100vfi-console/blob/11eb41f7fc2477c01556ad1fc7d5a94b8e72e490/host/ga100vfi/advanced_unlocks.py#L184-L211
+locator: "host/ga100vfi/advanced_unlocks.py: compute-unlock and _iff steps,
+  lines 184–211"
+date: null
+author: portz3r0 and upstream contributors
+supports: []
+refutes: []
+note: Upstream labels retained as reported evidence, not independent
+  reproduction here. SS0/SS1 words and rows are examples from tested cards, not
+  universal placement. The source explicitly refuses these macros in FF
+  placement. No general instruction decoder is derived from the examples.
+originalLabel: VERIFIED / TESTED_EXTERNAL
+originId: origin.kate-ff

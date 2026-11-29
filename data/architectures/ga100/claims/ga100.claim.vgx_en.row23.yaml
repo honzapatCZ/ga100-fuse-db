@@ -1,0 +1,27 @@
+schemaVersion: 1
+id: ga100.claim.vgx_en.row23
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.allspark-columns
+fieldId: ga100.vgx_en
+confidence: reported
+location:
+  space: physical
+  macro: main
+  row: 23
+  bits:
+    lo: 19
+    hi: 19
+  relationship: redundant
+polarity: unknown
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: Reported GA100/CMP sample-derived mapping only; not a functional
+    guarantee or a universal factory value.
+conflictsWith: []
+note: Reported column position; vGPU functionality depends on software and
+  licensing. Mapping only; no programming recipe.

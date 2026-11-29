@@ -1,0 +1,19 @@
+schemaVersion: 1
+id: ev.ahn-iff-limits
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.ga100-fuse-re
+url: https://github.com/ahnguyen17/ga100-fuse-re/blob/74dfb1666e35d87c9460c99c8d209330700a5aee/artifacts/vram-sweep.md#L64-L70
+locator: "artifacts/vram-sweep.md: IFF pointer / skip at 0x820050"
+date: null
+author: ahnguyen17
+supports: []
+refutes: []
+note: Identical sampled tails do not establish an IFF decoder. Row 490 value
+  0x008C2C3C and neighboring words are an opcode hypothesis only; row 496 value
+  0x009A4000 could be data. START writability, retention and timing are
+  unestablished; software override was unavailable. No memory unlock recipe
+  follows.
+originalLabel: low-evidence research question; not validated IFF disassembly
+originId: origin.ahn-fuse-re

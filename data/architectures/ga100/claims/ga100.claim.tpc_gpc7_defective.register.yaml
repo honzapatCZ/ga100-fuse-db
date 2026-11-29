@@ -1,0 +1,23 @@
+schemaVersion: 1
+id: ga100.claim.tpc_gpc7_defective.register
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.pico-fields
+fieldId: ga100.tpc_gpc7_defective
+confidence: reported
+location:
+  space: register
+  registerId: ga100.reg.tpc_gpc7_defective
+  bits:
+    lo: 0
+    hi: 7
+polarity: value
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: No functional guarantee; mapping scope only.
+conflictsWith: []
+note: Logical chain location is independent of MMIO and physical row coordinates.

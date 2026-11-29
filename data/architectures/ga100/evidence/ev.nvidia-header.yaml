@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ev.nvidia-header
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.nvidia
+locator: "src/common/inc/swref/published/ampere/ga100/dev_fuse.h: NV_FUSE_FEATURE_READOUT and NV_FUSE_OPT_NVDEC_DISABLE"
+url: https://github.com/NVIDIA/open-gpu-kernel-modules/blob/41595798880394d9c6fa5e76b37ffc1bc428cfb2/src/common/inc/swref/published/ampere/ga100/dev_fuse.h#L24-L33
+date: null
+author: NVIDIA CORPORATION & AFFILIATES
+supports: []
+refutes: []
+note: Published MMIO definitions; no physical ECC row is defined here.
+originalLabel: published
+originId: origin.nvidia

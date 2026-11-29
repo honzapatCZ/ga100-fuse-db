@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.research/
+test-results/
+playwright-report/
+*.local
+.cache/
+public/data/
+src/generated/
+public/CONTRIBUTING.md
+public/LICENSE
+public/THIRD_PARTY_NOTICES.md
+public/THIRD_PARTY_LICENSES.txt
+public/*.md
+public/docs/

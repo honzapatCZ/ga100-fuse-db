@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ga100.tpc_gpc5_disable
+architecture: ga100
+kind: field
+evidenceIds: []
+name: TPC_GPC5_DISABLE
+aliases:
+  - tpc_gpc5_disable
+  - NV_FUSE_OPT_TPC_GPC5_DISABLE
+category: compute
+description: TPC_GPC5_DISABLE option; keep this field distinct from defective and runtime status masks.
+tags:
+  - compute
+  - set-disables
+unknowns:
+  - No universal physical row assignment is inferred from this logical mapping.

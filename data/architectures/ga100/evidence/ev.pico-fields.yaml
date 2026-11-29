@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ev.pico-fields
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.pico
+locator: "host/ga100vfi/console/service.py: FF_FIELDS and FF_FIELD_DEFECT (lines 1578-1608)"
+url: https://github.com/portz3r0/pico-ga100vfi-console/blob/11eb41f7fc2477c01556ad1fc7d5a94b8e72e490/host/ga100vfi/console/service.py#L1578-L1608
+date: null
+author: portz3r0 and upstream contributors
+supports: []
+refutes: []
+note: Shared-block field boundaries; warning about clearing unrelated FBPA bits.
+originalLabel: verified vs batch1/batch2 and live shadow planes
+originId: origin.kate-ff

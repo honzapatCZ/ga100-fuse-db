@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ga100.row_remapper_en
+architecture: ga100
+kind: field
+evidenceIds: []
+name: ROW_REMAPPER_EN
+aliases:
+  - row_remapper_en
+  - NV_FUSE_OPT_ROW_REMAPPER_EN
+category: memory.reliability
+description: Row-remapper enable interpretation requires independent functional testing.
+tags:
+  - memory
+  - research
+unknowns:
+  - No reliable automatic recipe is available in this release.

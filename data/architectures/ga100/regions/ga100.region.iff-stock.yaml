@@ -1,0 +1,14 @@
+schemaVersion: 1
+id: ga100.region.iff-stock
+architecture: ga100
+kind: region
+evidenceIds:
+  - ev.blog-layout
+  - ev.wiki-boundary
+name: iff-stock
+macro: main
+start: 488
+end: 507
+classification: IFF
+layout: stock-reported
+note: Stock reported window only. Captured IFF_RECORD takes precedence for a particular dump.

@@ -1,0 +1,14 @@
+schemaVersion: 1
+id: source.wiki-floorsweep
+architecture: ga100
+kind: source
+evidenceIds: []
+title: "CMP Wiki: Fuses and floorsweep maps"
+url: https://cmp.wiki/w/index.php?title=Fuses_and_floorsweep_maps&oldid=2597
+revision: oldid=2597; SHA256 a15deb5d2da44e8c86c9582b37a8da2034b26b3c4ebe8cd2605eec8adc0b53a8
+retrievedAt: 2026-11-29
+author: CMP Wiki contributors and individually attributed reports
+license: Reuse terms not established during import
+redistribution: Only attributed factual summaries and source links are published. Raw crawl is
+  private research cache.
+originId: origin.wiki-lab

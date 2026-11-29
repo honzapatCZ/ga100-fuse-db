@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ev.wiki-nvlink-review
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.wiki-nvlink
+locator: "NVLink: What blocks it; Status; NVLink disable fuse cleared on the 10GB card"
+url: https://cmp.wiki/w/index.php?title=NVLink&oldid=2621
+date: null
+author: CMP Wiki contributors
+supports: []
+refutes: []
+note: A cleared disable mask is not a working NVLink. Board clock/bridge/software prerequisites
+  remain external; volatile 10GB failure is a separate scope.
+originalLabel: Reported; feature and fuse readback distinguished
+originId: origin.kate-nvlink

@@ -1,0 +1,13 @@
+schemaVersion: 1
+id: ga100.region.rir
+architecture: ga100
+kind: region
+evidenceIds:
+  - ev.blog-layout
+name: RIR macro
+macro: rir
+start: 0
+end: 7
+classification: RIR
+layout: separate-macro
+note: 8 physical rows; 16 repair instruction slots described upstream. Instruction decoding unsupported.

@@ -1,0 +1,55 @@
+schemaVersion: 1
+id: ga100.improve.nvlink
+architecture: ga100
+kind: improvement
+evidenceIds:
+  - ev.tools-fields
+  - ev.wiki-nvlink-review
+title: NVLink disable-mask review
+fieldIds:
+  - ga100.nvlink_disable
+tags:
+  - nvlink
+  - card-specific
+  - disable-to-defective
+policy:
+  classification: optional
+  rationale: Derive target disable masks from this card’s own defect observations. Optional offline
+    candidate analysis; no community recommendation, functional guarantee or physical health
+    inference.
+  goals:
+    - connectivity
+  reviewedAt: null
+  minIndependentTests: 1
+scope:
+  skuIds:
+    - cmp170hx-8gb
+  board: null
+  firmware: null
+  driver: null
+  conditions: CMP 170HX 8GB; cold card-specific observations and a complete, unambiguous FF region. No
+    health or functional outcome is inferred.
+requires: []
+conflictsWith: []
+desired:
+  - op: eq_observation
+    key: claim:ga100.claim.nvlink_disable.chain
+    other: register:ga100.reg.nvlink_defective
+prerequisites:
+  - op: required
+    key: register:ga100.reg.nvlink_defective
+  - op: eq_observation
+    key: claim:ga100.claim.nvlink_disable.chain
+    other: register:ga100.reg.nvlink_disable
+recipeIds:
+  - ga100.recipe.nvlink
+experimentIds:
+  - ga100.experiment.nvlink-reported
+verificationCriteria:
+  - Cold-boot readback must match this same card’s simulated targets and leave defect observations
+    unchanged.
+  - Validate board/clock/bridge/software readiness separately, then test training and functional
+    link traffic. A cleared mask alone is not a working link.
+tradeoffs:
+  - Permanent append-only OTP allocation is irreversible. Missing/conflicting masks block analysis.
+    Unrelated shared-block bits are preserved.

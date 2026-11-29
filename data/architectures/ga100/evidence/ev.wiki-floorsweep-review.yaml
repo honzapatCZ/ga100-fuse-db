@@ -1,0 +1,17 @@
+schemaVersion: 1
+id: ev.wiki-floorsweep-review
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.wiki-floorsweep
+locator: "Fuses_and_floorsweep_maps: Read your card's map; gpcprobe reads the GPC, FBP and FBPA
+  fuses without writing anything; Example gpc_probe.py output from an 8 GB card; gpcprobe on 10 GB
+  cards: GPC 5 healthy, 3 disabled, 0 or 1 defective; FBP 10, 2, 2"
+url: https://cmp.wiki/w/index.php?title=Fuses_and_floorsweep_maps&oldid=2597
+date: null
+author: CMP Wiki contributors
+supports: []
+refutes: []
+note: Factory floorsweep and defective masks are card-specific; an absent capture is not zero.
+originalLabel: See original per-entry Lab / Upstream / Community labels
+originId: origin.wiki-lab

@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ev.kate-removed
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.ga100vfi
+locator: README.md at pinned HEAD
+url: https://github.com/kate-land/ga100vfi/blob/39b7bfe5a148731d90a052b13cad6d69188c59bf/README.md
+date: null
+author: Kate Land
+supports: []
+refutes: []
+note: Repository now links to community implementations. Original JSON/register assets referenced by
+  other projects are absent at this revision.
+originalLabel: null
+originId: origin.kate-ff

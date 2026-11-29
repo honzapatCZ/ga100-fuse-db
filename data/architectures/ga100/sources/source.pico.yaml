@@ -1,0 +1,13 @@
+schemaVersion: 1
+id: source.pico
+architecture: ga100
+kind: source
+evidenceIds: []
+title: pico-ga100vfi-console
+url: https://github.com/portz3r0/pico-ga100vfi-console
+revision: 11eb41f7fc2477c01556ad1fc7d5a94b8e72e490
+retrievedAt: 2026-11-29
+author: portz3r0 and upstream contributors
+license: MIT
+redistribution: Factual annotations and schema shape; see upstream license.
+originId: origin.kate-ff

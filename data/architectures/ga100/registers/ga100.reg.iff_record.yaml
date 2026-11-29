@@ -1,0 +1,22 @@
+schemaVersion: 1
+id: ga100.reg.iff_record
+architecture: ga100
+kind: register
+evidenceIds:
+  - ev.wiki-boundary
+name: NV_FUSE_IFF_RECORD
+aliases:
+  - iff_record
+  - NV_FUSE_IFF_RECORD
+  - IFF_RECORD
+address: "0x00820050"
+width: 32
+access: null
+fields:
+  - name: DATA
+    bits:
+      lo: 0
+      hi: 31
+    fieldId: null
+    values: {}
+note: Observed register values do not establish functional behavior or physical fuse placement.

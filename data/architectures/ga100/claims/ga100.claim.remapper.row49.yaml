@@ -1,0 +1,25 @@
+schemaVersion: 1
+id: ga100.claim.remapper.row49
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.pico-fpf
+fieldId: ga100.row_remapper_en
+confidence: reported
+location:
+  space: physical
+  macro: main
+  row: 49
+  bits:
+    lo: 5
+    hi: 5
+  relationship: redundant
+polarity: set_enables
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: No functional guarantee; mapping scope only.
+conflictsWith: []
+note: "Original annotation: UNVERIFIED; reported coordinate does not establish recommendation."

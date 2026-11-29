@@ -1,0 +1,29 @@
+schemaVersion: 1
+id: ga100.claim.tpc_gpc7_defective.otp416.pri
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.ffcalc-hardrows
+fieldId: ga100.tpc_gpc7_defective
+confidence: inferred
+location:
+  space: physical
+  macro: main
+  row: 26
+  bits:
+    lo: 0
+    hi: 7
+  relationship: primary
+polarity: value
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: Reported GA100/CMP sample-derived mapping only; not a functional
+    guarantee or a universal factory value.
+conflictsWith:
+  - ga100.claim.tpc_gpc7_defective.otp737.pri
+note: "Upstream alias: candidate slot assignment, not a settled location. Equal
+  sample values cannot identify which field owns this slot. Alternatives are
+  retained; no automatic selection or programming."

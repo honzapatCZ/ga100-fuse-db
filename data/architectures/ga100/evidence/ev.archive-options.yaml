@@ -1,0 +1,17 @@
+schemaVersion: 1
+id: ev.archive-options
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.cmpglitch-catalog
+url: https://cmp.wiki/wiki/CMPGlitch_fuse_research_archive
+locator: CMPGlitch/ga100vfi/gpu0-registers/crates/gpu0-capture/data/ga100-options.json
+date: null
+author: Kate Land and ga100vfi contributors
+supports: []
+refutes: []
+note: Selected exact key/value addresses recovered from the public archive. An
+  address does not establish option field width, physical placement or
+  functionality. Archive availability is not independent reproduction.
+originalLabel: historical register-address catalog
+originId: origin.kate-ff

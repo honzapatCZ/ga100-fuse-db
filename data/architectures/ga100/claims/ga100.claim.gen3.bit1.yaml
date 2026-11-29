@@ -1,0 +1,26 @@
+schemaVersion: 1
+id: ga100.claim.gen3.bit1
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.blog-fields
+  - ev.wiki-pcie
+fieldId: ga100.pcie_gen3_disable
+confidence: contested
+location:
+  space: chain
+  chain: 2
+  bits:
+    lo: 625
+    hi: 625
+polarity: unknown
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: No functional guarantee; mapping scope only.
+conflictsWith:
+  - ga100.claim.gen3.bit9
+note: Possible member of the coupled pair in the original source; not an independently assigned
+  speed bit.

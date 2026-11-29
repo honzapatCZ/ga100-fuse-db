@@ -1,0 +1,36 @@
+schemaVersion: 1
+id: ga100.iff.ss0-example
+architecture: ga100
+kind: record_pattern
+evidenceIds:
+  - ev.pico-iff-examples
+title: SS0 compute-speed IFF example
+description: A reported two-word boot IFF WRITE_DW macro, retained for
+  exact-word recognition only.
+mechanism: IFF
+confidence: reported
+scope:
+  skuIds:
+    - cmp170hx-8gb
+  board: null
+  firmware: null
+  driver: null
+  conditions: Reference words from upstream tested cards; board, firmware and
+    driver applicability must be independently checked.
+words:
+  - "0x082381FD"
+  - "0x88888888"
+roles:
+  - header
+  - data
+exampleRows:
+  - 484
+  - 485
+registerId: ga100.reg.feat_ovr_sm_spd_ss0
+resultValue: "0x88888888"
+limitations:
+  - Example rows are source-specific, not allocation guidance.
+  - An exact word match does not prove execution, reset behavior or performance.
+  - No generic opcode/address decoding, simulation or candidate generation is
+    supported.
+decoder: exact-match-only

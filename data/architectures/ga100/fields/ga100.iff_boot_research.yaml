@@ -1,0 +1,25 @@
+schemaVersion: 1
+id: ga100.iff_boot_research
+architecture: ga100
+kind: field
+evidenceIds:
+  - ev.ahn-iff-limits
+  - ev.allspark-sw-iff
+name: IFF boot instructions and software overlays
+aliases:
+  - SW-IFF
+  - IFF skip
+  - IFF START
+category: research.iff
+description: Boot instruction records and software-injected FF overlays are
+  separate mechanisms. Exact boot examples are cataloged; software transport and
+  timing claims remain research.
+tags:
+  - IFF
+  - research
+unknowns:
+  - No general IFF instruction grammar or validated VRAM-limiting instruction is
+    established here.
+  - START write retention and host timing are unproven. Software override
+    prerequisites may be unavailable.
+  - A neighboring word that resembles an address may be instruction data.

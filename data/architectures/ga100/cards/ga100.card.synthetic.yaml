@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ga100.card.synthetic
+architecture: ga100
+kind: card
+evidenceIds: []
+name: Synthetic CMP 170HX analysis fixture
+sku: cmp170hx-8gb
+memoryGiB: null
+board: null
+pseudonym: null
+provenance: Generated fictional values for software testing. Not a real card or a healthy baseline.
+permission: CC0-1.0; authored for this project
+snapshotIds:
+  - ga100.snapshot.synthetic-before
+  - ga100.snapshot.synthetic-after

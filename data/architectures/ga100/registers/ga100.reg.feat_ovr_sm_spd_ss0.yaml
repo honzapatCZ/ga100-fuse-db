@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ga100.reg.feat_ovr_sm_spd_ss0
+architecture: ga100
+kind: register
+evidenceIds:
+  - ev.pico-iff-examples
+name: SS0 (reported compute-speed target)
+aliases:
+  - SS0
+address: "0x0082381C"
+width: 32
+access: null
+fields: []
+note: Address and shorthand reported by the IFF example. Register access and
+  general instruction encoding are not established.

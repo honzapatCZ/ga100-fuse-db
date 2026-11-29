@@ -1,0 +1,18 @@
+schemaVersion: 1
+id: ev.wiki-ecc-review
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.wiki-ecc
+locator: "ECC: What it sets; ECC named the next priority (2026-07-19); ECC on the open-goals lists,
+  July to September 2026; Studebaker's probe of the 0x82380c feature-override register, and the
+  Booter blocker (2026-07-29)"
+url: https://cmp.wiki/w/index.php?title=ECC&oldid=2590
+date: null
+author: CMP Wiki contributors
+supports: []
+refutes: []
+note: Physical ECC interpretations and functional enablement remain disputed; no automated ECC
+  recipe is justified.
+originalLabel: Contested
+originId: origin.wiki-lab

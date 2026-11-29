@@ -1,0 +1,17 @@
+schemaVersion: 1
+id: ga100.pcie_gen3_disable
+architecture: ga100
+kind: field
+evidenceIds: []
+name: DISABLE_GEN3_SPEED
+aliases:
+  - pcie_gen3_disable
+  - NV_FUSE_OPT_DISABLE_GEN3_SPEED
+category: connectivity.pcie
+description: The original report couples block 39 bits 1 and 9. A later lab summary attributes speed
+  gating to bit 9.
+tags:
+  - connectivity
+  - set-disables
+unknowns:
+  - Bit 1 attribution remains unresolved; do not silently choose a location.

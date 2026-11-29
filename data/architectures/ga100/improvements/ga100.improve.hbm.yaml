@@ -1,0 +1,97 @@
+schemaVersion: 1
+id: ga100.improve.hbm
+architecture: ga100
+kind: improvement
+evidenceIds:
+  - ev.lab-results
+  - ev.lab-constraints
+  - ev.wiki-reference-review
+title: Memory partition floorsweep
+fieldIds:
+  - ga100.fbio_disable
+  - ga100.fbpa_disable
+  - ga100.rop_l2_disable
+  - ga100.fbp_disable
+tags:
+  - hbm
+  - card-specific
+  - disable-to-defective
+policy:
+  classification: optional
+  rationale: Derive target disable masks from this card’s own defect observations. Optional offline
+    candidate analysis; no community recommendation, functional guarantee or physical health
+    inference.
+  goals:
+    - memory
+  reviewedAt: null
+  minIndependentTests: 1
+scope:
+  skuIds:
+    - cmp170hx-8gb
+  board: null
+  firmware: null
+  driver: null
+  conditions: CMP 170HX 8GB; cold card-specific observations and a complete, unambiguous FF region. No
+    health or functional outcome is inferred.
+requires: []
+conflictsWith: []
+desired:
+  - op: eq_observation
+    key: claim:ga100.claim.fbio_disable.chain
+    other: register:ga100.reg.fbio_defective
+  - op: eq_observation
+    key: claim:ga100.claim.fbpa_disable.chain
+    other: register:ga100.reg.fbpa_defective
+  - op: eq_observation
+    key: claim:ga100.claim.rop_l2_disable.chain
+    other: register:ga100.reg.rop_l2_defective
+  - op: eq_observation
+    key: claim:ga100.claim.fbp_disable.chain
+    other: register:ga100.reg.fbp_defective
+prerequisites:
+  - op: required
+    key: register:ga100.reg.fbio_defective
+  - op: eq_observation
+    key: claim:ga100.claim.fbio_disable.chain
+    other: register:ga100.reg.fbio_disable
+  - op: required
+    key: register:ga100.reg.fbpa_defective
+  - op: eq_observation
+    key: claim:ga100.claim.fbpa_disable.chain
+    other: register:ga100.reg.fbpa_disable
+  - op: required
+    key: register:ga100.reg.rop_l2_defective
+  - op: eq_observation
+    key: claim:ga100.claim.rop_l2_disable.chain
+    other: register:ga100.reg.rop_l2_disable
+  - op: required
+    key: register:ga100.reg.fbp_defective
+  - op: eq_observation
+    key: claim:ga100.claim.fbp_disable.chain
+    other: register:ga100.reg.fbp_disable
+  - op: paired_masks
+    key: register:ga100.reg.fbp_defective
+    pairedKeys:
+      - register:ga100.reg.fbio_defective
+      - register:ga100.reg.fbpa_defective
+      - register:ga100.reg.rop_l2_defective
+    units: 12
+  - op: paired_masks
+    key: claim:ga100.claim.fbp_disable.chain
+    pairedKeys:
+      - claim:ga100.claim.fbio_disable.chain
+      - claim:ga100.claim.fbpa_disable.chain
+      - claim:ga100.claim.rop_l2_disable.chain
+    units: 12
+recipeIds:
+  - ga100.recipe.hbm
+experimentIds:
+  - ga100.experiment.hbm-reported
+verificationCriteria:
+  - Cold-boot readback must match this same card’s simulated targets and leave defect observations
+    unchanged.
+  - Validate each memory partition under sustained memory testing and use driver geometry
+    appropriate to this card’s actual partition layout. No capacity is promised.
+tradeoffs:
+  - Permanent append-only OTP allocation is irreversible. Missing/conflicting masks block analysis.
+    Unrelated shared-block bits are preserved.

@@ -1,0 +1,38 @@
+name: Application bug
+description: Report incorrect behavior, import errors or accessibility barriers
+body:
+  - type: markdown
+    attributes:
+      value: For vulnerabilities or private-data exposure, follow SECURITY.md. Use synthetic examples; do not upload private card captures, identifiers or credentials.
+  - type: input
+    id: build
+    attributes:
+      label: Version or build commit
+      description: Shown in the app; write unknown if unavailable.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and operating system
+      description: Include assistive technology if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps and affected route
+      description: Give the smallest sequence that reproduces the problem. Include affected stable entity IDs if applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Minimal synthetic input or diagnostic
+      description: Optional. Review all pasted text and attachments for private information. Do not include a real capture just to reproduce a parser error.

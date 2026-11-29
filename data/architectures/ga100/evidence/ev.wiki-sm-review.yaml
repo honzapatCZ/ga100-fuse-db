@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ev.wiki-sm-review
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.wiki-sm
+locator: "Full_SM_unlock: compute masks and lab results"
+url: https://cmp.wiki/w/index.php?title=Full_SM_unlock&oldid=2595
+date: null
+author: CMP Wiki contributors
+supports: []
+refutes: []
+note: Compute target masks, cold-boot results, runtime RECONFIG and GPC-last ordering.
+originalLabel: See original per-entry Lab / Upstream / Community labels
+originId: origin.wiki-lab

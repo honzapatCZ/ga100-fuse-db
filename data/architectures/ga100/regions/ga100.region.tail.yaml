@@ -1,0 +1,14 @@
+schemaVersion: 1
+id: ga100.region.tail
+architecture: ga100
+kind: region
+evidenceIds:
+  - ev.blog-layout
+  - ev.wiki-boundary
+name: tail
+macro: main
+start: 508
+end: 511
+classification: unknown
+layout: unknown
+note: No universal record classification assigned.

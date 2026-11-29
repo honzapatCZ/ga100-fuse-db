@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ev.tools-fields
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.ff-tools
+locator: "planner/ff_dump.py: FF_OPTIONS; decode_record; build_chains"
+url: https://github.com/kprinssu/ga100-ff-tools/blob/594e83ddd336469aea303d466d0c1d2a1edb2d05/planner/ff_dump.py#L80-L132
+date: null
+author: kprinssu; xPatrik credited for supplied research
+supports: []
+refutes: []
+note: Mapping table derives from Kate Land. Do not count this as independent mapping confirmation.
+originalLabel: null
+originId: origin.kate-ff

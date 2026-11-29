@@ -1,0 +1,22 @@
+schemaVersion: 1
+id: ga100.reg.fbio_disable
+architecture: ga100
+kind: register
+evidenceIds:
+  - ev.tools-fields
+name: NV_FUSE_OPT_FBIO_DISABLE
+aliases:
+  - fbio_disable
+  - FBIO_DISABLE
+  - OPT_FBIO_DISABLE
+address: "0x0082036C"
+width: 32
+access: null
+fields:
+  - name: DATA
+    bits:
+      lo: 0
+      hi: 23
+    fieldId: ga100.fbio_disable
+    values: {}
+note: Observed register values do not establish functional behavior or physical fuse placement.

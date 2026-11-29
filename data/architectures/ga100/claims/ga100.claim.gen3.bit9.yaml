@@ -1,0 +1,25 @@
+schemaVersion: 1
+id: ga100.claim.gen3.bit9
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.wiki-pcie
+  - ev.tools-pcie
+fieldId: ga100.pcie_gen3_disable
+confidence: contested
+location:
+  space: chain
+  chain: 2
+  bits:
+    lo: 633
+    hi: 633
+polarity: set_disables
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: No functional guarantee; mapping scope only.
+conflictsWith:
+  - ga100.claim.gen3.bit1
+note: Wiki lab summary assigns bit 9; original report retains pair ambiguity.

@@ -1,0 +1,26 @@
+schemaVersion: 1
+id: ga100.recipe.ecc
+architecture: ga100
+kind: recipe
+evidenceIds:
+  - ev.pico-fpf
+  - ev.wiki-ecc
+improvementId: ga100.improve.ecc
+title: Contested ECC FPF interpretation
+mechanism: FPF
+scope:
+  skuIds:
+    - cmp170hx-8gb
+  board: null
+  firmware: null
+  driver: null
+  conditions: CMP 170HX 8GB only; matching captured baseline required.
+preconditions: []
+operations:
+  - op: unsupported
+    mechanism: research
+    reason: ECC physical mapping and functional effects remain contested; no row candidate is emitted.
+risk: Physical ECC controls are disputed.
+expectedEffects:
+  - Unknown
+experimentIds: []

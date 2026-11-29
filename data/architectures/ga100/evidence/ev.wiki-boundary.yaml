@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ev.wiki-boundary
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.cmp-wiki
+locator: "How the fuses fit together: physical rows table"
+url: https://cmp.wiki/w/index.php?title=Fuse_reference:_every_field_and_how_to_compute_it&oldid=2596
+date: null
+author: CMP Wiki contributors; darkmaniac7 lab notes
+supports: []
+refutes: []
+note: Wiki describes row 487 separately and a stock 488-507 IFF window. Pinned ffcalc revision now
+  includes row 487; retain the historical difference.
+originalLabel: reported
+originId: origin.wiki-lab

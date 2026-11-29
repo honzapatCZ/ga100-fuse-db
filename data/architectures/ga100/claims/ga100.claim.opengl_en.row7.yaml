@@ -1,0 +1,27 @@
+schemaVersion: 1
+id: ga100.claim.opengl_en.row7
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.allspark-columns
+fieldId: ga100.opengl_en
+confidence: reported
+location:
+  space: physical
+  macro: main
+  row: 7
+  bits:
+    lo: 18
+    hi: 18
+  relationship: redundant
+polarity: unknown
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: Reported GA100/CMP sample-derived mapping only; not a functional
+    guarantee or a universal factory value.
+conflictsWith: []
+note: Reported column position; no graphics functionality is inferred. Mapping
+  only; no programming recipe.

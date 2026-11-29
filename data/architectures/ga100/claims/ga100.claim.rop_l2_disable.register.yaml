@@ -1,0 +1,23 @@
+schemaVersion: 1
+id: ga100.claim.rop_l2_disable.register
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.tools-fields
+fieldId: ga100.rop_l2_disable
+confidence: reported
+location:
+  space: register
+  registerId: ga100.reg.rop_l2_disable
+  bits:
+    lo: 0
+    hi: 23
+polarity: set_disables
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: No functional guarantee; mapping scope only.
+conflictsWith: []
+note: Logical chain location is independent of MMIO and physical row coordinates.

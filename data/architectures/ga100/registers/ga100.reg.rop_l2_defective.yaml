@@ -1,0 +1,22 @@
+schemaVersion: 1
+id: ga100.reg.rop_l2_defective
+architecture: ga100
+kind: register
+evidenceIds:
+  - ev.pico-fields
+name: NV_FUSE_OPT_ROP_L2_DEFECTIVE
+aliases:
+  - rop_l2_defective
+  - ROP_L2_DEFECTIVE
+  - ROP_L2_DEFECTIVE
+address: "0x008205E8"
+width: 32
+access: null
+fields:
+  - name: DATA
+    bits:
+      lo: 0
+      hi: 23
+    fieldId: ga100.rop_l2_defective
+    values: {}
+note: Observed register values do not establish functional behavior or physical fuse placement.

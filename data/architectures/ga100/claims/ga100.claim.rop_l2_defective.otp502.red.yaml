@@ -1,0 +1,41 @@
+schemaVersion: 1
+id: ga100.claim.rop_l2_defective.otp502.red
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.ffcalc-hardrows
+fieldId: ga100.rop_l2_defective
+confidence: inferred
+location:
+  space: physical
+  macro: main
+  row: 31
+  bits:
+    lo: 22
+    hi: 31
+  relationship: redundant
+  fieldBits:
+    lo: 0
+    hi: 9
+  continuation:
+    - row: 33
+      bits:
+        lo: 0
+        hi: 13
+      fieldBits:
+        lo: 10
+        hi: 23
+polarity: value
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: Reported GA100/CMP sample-derived mapping only; not a functional
+    guarantee or a universal factory value.
+conflictsWith:
+  - ga100.claim.rop_l2_defective.otp444.red
+  - ga100.claim.rop_l2_defective.otp468.red
+note: "Upstream alias: candidate slot assignment, not a settled location. Equal
+  sample values cannot identify which field owns this slot. Alternatives are
+  retained; no automatic selection or programming."

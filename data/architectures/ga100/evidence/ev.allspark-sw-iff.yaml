@@ -1,0 +1,18 @@
+schemaVersion: 1
+id: ev.allspark-sw-iff
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.allspark
+url: https://github.com/darkmaniac7/cmp170hx-8gb-vfi-tools/blob/f422f80a716fff2c1dc112abcf2e9d43a04b6614/docs/ALLSPARK.md
+locator: "docs/ALLSPARK.md: Part 3, volatile test (lines 304–318)"
+date: null
+author: Petri Krohn
+supports: []
+refutes: []
+note: Describes software-injected FF overlays, with runtime gates and
+  reset-sensitive state. This is distinct from persistent boot IFF instruction
+  macros. Availability is card/software dependent; reports with unavailable
+  software override are retained separately.
+originalLabel: SW-IFF volatile test (reported)
+originId: origin.allspark

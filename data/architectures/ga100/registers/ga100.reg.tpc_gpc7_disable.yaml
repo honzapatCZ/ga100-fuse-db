@@ -1,0 +1,23 @@
+schemaVersion: 1
+id: ga100.reg.tpc_gpc7_disable
+architecture: ga100
+kind: register
+evidenceIds:
+  - ev.tools-fields
+name: NV_FUSE_OPT_TPC_GPC7_DISABLE
+aliases:
+  - tpc_gpc7_disable
+  - TPC_GPC7_DISABLE
+  - OPT_TPC_GPC7_DISABLE
+  - OPT_TPC_DISABLE_GPC7
+address: "0x0082077C"
+width: 32
+access: null
+fields:
+  - name: DATA
+    bits:
+      lo: 0
+      hi: 7
+    fieldId: ga100.tpc_gpc7_disable
+    values: {}
+note: Observed register values do not establish functional behavior or physical fuse placement.

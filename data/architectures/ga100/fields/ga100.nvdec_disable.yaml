@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ga100.nvdec_disable
+architecture: ga100
+kind: field
+evidenceIds: []
+name: NVDEC_DISABLE
+aliases:
+  - nvdec_disable
+  - NV_FUSE_OPT_NVDEC_DISABLE
+category: media
+description: NVDEC_DISABLE option; keep this field distinct from defective and runtime status masks.
+tags:
+  - media
+  - set-disables
+unknowns:
+  - No universal physical row assignment is inferred from this logical mapping.

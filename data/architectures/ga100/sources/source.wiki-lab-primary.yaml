@@ -1,0 +1,13 @@
+schemaVersion: 1
+id: source.wiki-lab-primary
+architecture: ga100
+kind: source
+evidenceIds: []
+title: Primary lab floorsweep results and constraints
+url: https://github.com/darkmaniac7/cmp170hx-8gb-vfi-tools
+revision: f422f80a716fff2c1dc112abcf2e9d43a04b6614
+retrievedAt: 2026-11-29
+author: darkmaniac7 and credited lab contributors
+license: MIT (repository LICENSE); no upstream code copied
+redistribution: Factual summaries only. No card captures or device instructions redistributed.
+originId: origin.wiki-lab

@@ -1,0 +1,48 @@
+schemaVersion: 1
+id: ga100.recipe.pcie
+architecture: ga100
+kind: recipe
+evidenceIds:
+  - ev.tools-pcie
+  - ev.calc-fields
+improvementId: ga100.improve.pcie
+title: Preserve every bit outside the documented Gen4/boot gates
+mechanism: FF
+scope:
+  skuIds:
+    - cmp170hx-8gb
+  board: null
+  firmware: null
+  driver: null
+  conditions: CMP 170HX 8GB only; matching captured baseline required.
+preconditions:
+  - op: masked_eq
+    key: block:2:47
+    mask: "0x00000008"
+    value: "0x00000008"
+  - op: masked_eq
+    key: block:2:49
+    mask: "0x000000C0"
+    value: "0x000000C0"
+operations:
+  - op: ff_edit
+    claimId: ga100.claim.pcie_gen4_disable.chain
+    value: "0x00000000"
+    fromObservation: null
+    order: 210
+  - op: ff_edit
+    claimId: ga100.claim.boot_gen23_disable.chain
+    value: "0x00000000"
+    fromObservation: null
+    order: 210
+  - op: ff_edit
+    claimId: ga100.claim.boot_gen3_disable.chain
+    value: "0x00000000"
+    fromObservation: null
+    order: 210
+risk: Manual review required. Gen3 bit attribution is unresolved and is deliberately excluded from
+  this recipe.
+expectedEffects:
+  - Simulated clearing of the three named gate bits only; measured PCIe speed is unknown.
+experimentIds:
+  - ga100.experiment.pcie-tools

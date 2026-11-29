@@ -1,0 +1,25 @@
+schemaVersion: 1
+id: ga100.claim.program.row0
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.blog-control
+fieldId: ga100.enable_fuse_program
+confidence: reported
+location:
+  space: physical
+  macro: main
+  row: 0
+  bits:
+    lo: 0
+    hi: 0
+  relationship: primary
+polarity: set_enables
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: No functional guarantee; mapping scope only.
+conflictsWith: []
+note: Logical chain location is independent of MMIO and physical row coordinates.

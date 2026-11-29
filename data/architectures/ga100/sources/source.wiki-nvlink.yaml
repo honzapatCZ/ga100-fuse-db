@@ -1,0 +1,14 @@
+schemaVersion: 1
+id: source.wiki-nvlink
+architecture: ga100
+kind: source
+evidenceIds: []
+title: "CMP Wiki: NVLink"
+url: https://cmp.wiki/w/index.php?title=NVLink&oldid=2621
+revision: oldid=2621; SHA256 2ff02fe0a97c51cb59faf8d0600f5f4f4de6e548b03b819839a6a1372fc1f3da
+retrievedAt: 2026-11-29
+author: CMP Wiki contributors and individually attributed reports
+license: Reuse terms not established during import
+redistribution: Only attributed factual summaries and source links are published. Raw crawl is
+  private research cache.
+originId: origin.kate-nvlink

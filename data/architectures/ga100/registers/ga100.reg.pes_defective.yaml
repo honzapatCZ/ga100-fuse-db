@@ -1,0 +1,22 @@
+schemaVersion: 1
+id: ga100.reg.pes_defective
+architecture: ga100
+kind: register
+evidenceIds:
+  - ev.pico-fields
+name: NV_FUSE_OPT_PES_DEFECTIVE
+aliases:
+  - pes_defective
+  - PES_DEFECTIVE
+  - PES_DEFECTIVE
+address: "0x00820698"
+width: 32
+access: null
+fields:
+  - name: DATA
+    bits:
+      lo: 0
+      hi: 23
+    fieldId: ga100.pes_defective
+    values: {}
+note: Observed register values do not establish functional behavior or physical fuse placement.

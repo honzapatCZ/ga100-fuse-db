@@ -1,0 +1,14 @@
+schemaVersion: 1
+id: ga100.reg.devid_sw_override_dis
+architecture: ga100
+kind: register
+evidenceIds:
+  - ev.archive-options
+name: NV_FUSE_OPT_DEVID_SW_OVERRIDE_DIS
+aliases: []
+address: "0x00820584"
+width: 32
+access: null
+fields: []
+note: Archived address only. Field width, access behavior and physical OTP/chain
+  assignment are not supplied by this catalog.

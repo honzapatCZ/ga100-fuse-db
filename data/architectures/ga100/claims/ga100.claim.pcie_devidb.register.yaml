@@ -1,0 +1,23 @@
+schemaVersion: 1
+id: ga100.claim.pcie_devidb.register
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.tools-fields
+fieldId: ga100.pcie_devidb
+confidence: reported
+location:
+  space: register
+  registerId: ga100.reg.pcie_devidb
+  bits:
+    lo: 0
+    hi: 15
+polarity: value
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: No functional guarantee; mapping scope only.
+conflictsWith: []
+note: Logical chain location is independent of MMIO and physical row coordinates.

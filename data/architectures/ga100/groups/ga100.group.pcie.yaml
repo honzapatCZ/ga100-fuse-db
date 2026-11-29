@@ -1,0 +1,26 @@
+schemaVersion: 1
+id: ga100.group.pcie
+architecture: ga100
+kind: group
+evidenceIds:
+  - ev.pico-fields
+name: PCIe capability gates
+fieldIds:
+  - ga100.pcie_gen4_disable
+  - ga100.boot_gen23_disable
+  - ga100.boot_gen3_disable
+  - ga100.pcie_gen3_disable
+claimIds:
+  - ga100.claim.pcie_gen4_disable.chain
+  - ga100.claim.boot_gen23_disable.chain
+  - ga100.claim.boot_gen23_disable.register
+  - ga100.claim.boot_gen3_disable.chain
+  - ga100.claim.boot_gen3_disable.register
+  - ga100.claim.gen3.bit1
+  - ga100.claim.gen3.bit9
+  - ga100.claim.pcie_gen4_disable.register
+tags:
+  - pcie
+  - ga100
+  - evidence
+semantics: Capability declarations, boot policy and measured link speed are separate states.

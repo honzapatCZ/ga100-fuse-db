@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ev.lab-constraints
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.wiki-lab-primary
+locator: docs/GUIDE.md lines 223–270, 528–558
+url: https://github.com/darkmaniac7/cmp170hx-8gb-vfi-tools/blob/f422f80a716fff2c1dc112abcf2e9d43a04b6614/docs/GUIDE.md
+date: null
+author: darkmaniac7 lab
+supports: []
+refutes: []
+note: Compute TPC/PES records precede GPC; memory masks agree and FBP is last. Driver geometry and
+  runtime masks remain separate from fuse targets.
+originalLabel: "Lab: seven 8GB cards, one reporting lab"
+originId: origin.wiki-lab

@@ -1,0 +1,21 @@
+schemaVersion: 1
+id: ga100.group.ecc
+architecture: ga100
+kind: group
+evidenceIds:
+  - ev.pico-fields
+name: ECC and reliability
+fieldIds:
+  - ga100.ecc_en
+  - ga100.row_remapper_en
+claimIds:
+  - ga100.claim.ecc.readout
+  - ga100.claim.ecc.row6
+  - ga100.claim.ecc.row7
+  - ga100.claim.remapper.row48
+  - ga100.claim.remapper.row49
+tags:
+  - ecc
+  - ga100
+  - evidence
+semantics: Physical options alone do not prove ECC or repair functionality.

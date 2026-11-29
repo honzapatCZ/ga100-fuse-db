@@ -1,0 +1,22 @@
+schemaVersion: 1
+id: ga100.reg.pcie_devidb
+architecture: ga100
+kind: register
+evidenceIds:
+  - ev.tools-fields
+name: NV_FUSE_OPT_PCIE_DEVIDB
+aliases:
+  - pcie_devidb
+  - PCIE_DEVIDB
+  - OPT_PCIE_DEVIDB
+address: "0x0082056C"
+width: 32
+access: null
+fields:
+  - name: DATA
+    bits:
+      lo: 0
+      hi: 15
+    fieldId: ga100.pcie_devidb
+    values: {}
+note: Observed register values do not establish functional behavior or physical fuse placement.

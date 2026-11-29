@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ev.wiki-archive-review
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.wiki-archive
+locator: "CMPGlitch_fuse_research_archive: Download; Contents; Reported card and limits; Publication review"
+url: https://cmp.wiki/w/index.php?title=CMPGlitch_fuse_research_archive&oldid=1902
+date: null
+author: CMP Wiki contributors
+supports: []
+refutes: []
+note: Research archive is an index of earlier evidence, not an independent functional experiment.
+originalLabel: See original per-entry Lab / Upstream / Community labels
+originId: origin.wiki-lab

@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ga100.enable_fuse_program
+architecture: ga100
+kind: field
+evidenceIds: []
+name: ENABLE_FUSE_PROGRAM
+aliases:
+  - enable_fuse_program
+  - NV_FUSE_OPT_ENABLE_FUSE_PROGRAM
+category: control
+description: Program-enable control option described in original research. Altering access control
+  is discouraged.
+tags:
+  - control
+  - research
+unknowns: []

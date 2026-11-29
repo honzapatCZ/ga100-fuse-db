@@ -1,0 +1,88 @@
+schemaVersion: 1
+id: ga100.recipe.compute
+architecture: ga100
+kind: recipe
+evidenceIds:
+  - ev.lab-results
+  - ev.lab-constraints
+  - ev.wiki-reference-review
+improvementId: ga100.improve.compute
+title: Derive GPC / TPC / PES DISABLE from this card’s DEFECTIVE masks
+mechanism: FF
+scope:
+  skuIds:
+    - cmp170hx-8gb
+  board: null
+  firmware: null
+  driver: null
+  conditions: CMP 170HX 8GB; cold card-specific observations and a complete, unambiguous FF region. No
+    health or functional outcome is inferred.
+preconditions: []
+operations:
+  - op: ff_edit
+    claimId: ga100.claim.tpc_gpc0_disable.chain
+    value: null
+    fromObservation: register:ga100.reg.tpc_gpc0_defective
+    protectObservation: register:ga100.reg.tpc_gpc0_defective
+    order: 10
+  - op: ff_edit
+    claimId: ga100.claim.tpc_gpc1_disable.chain
+    value: null
+    fromObservation: register:ga100.reg.tpc_gpc1_defective
+    protectObservation: register:ga100.reg.tpc_gpc1_defective
+    order: 10
+  - op: ff_edit
+    claimId: ga100.claim.tpc_gpc2_disable.chain
+    value: null
+    fromObservation: register:ga100.reg.tpc_gpc2_defective
+    protectObservation: register:ga100.reg.tpc_gpc2_defective
+    order: 10
+  - op: ff_edit
+    claimId: ga100.claim.tpc_gpc3_disable.chain
+    value: null
+    fromObservation: register:ga100.reg.tpc_gpc3_defective
+    protectObservation: register:ga100.reg.tpc_gpc3_defective
+    order: 10
+  - op: ff_edit
+    claimId: ga100.claim.tpc_gpc4_disable.chain
+    value: null
+    fromObservation: register:ga100.reg.tpc_gpc4_defective
+    protectObservation: register:ga100.reg.tpc_gpc4_defective
+    order: 10
+  - op: ff_edit
+    claimId: ga100.claim.tpc_gpc5_disable.chain
+    value: null
+    fromObservation: register:ga100.reg.tpc_gpc5_defective
+    protectObservation: register:ga100.reg.tpc_gpc5_defective
+    order: 10
+  - op: ff_edit
+    claimId: ga100.claim.tpc_gpc6_disable.chain
+    value: null
+    fromObservation: register:ga100.reg.tpc_gpc6_defective
+    protectObservation: register:ga100.reg.tpc_gpc6_defective
+    order: 10
+  - op: ff_edit
+    claimId: ga100.claim.tpc_gpc7_disable.chain
+    value: null
+    fromObservation: register:ga100.reg.tpc_gpc7_defective
+    protectObservation: register:ga100.reg.tpc_gpc7_defective
+    order: 10
+  - op: ff_edit
+    claimId: ga100.claim.pes_disable.chain
+    value: null
+    fromObservation: register:ga100.reg.pes_defective
+    protectObservation: register:ga100.reg.pes_defective
+    order: 20
+  - op: ff_edit
+    claimId: ga100.claim.gpc_disable.chain
+    value: null
+    fromObservation: register:ga100.reg.gpc_defective
+    protectObservation: register:ga100.reg.gpc_defective
+    order: 90
+risk: Offline manual-review candidate only. Physical health and board/driver prerequisites are not
+  established by masks.
+expectedEffects:
+  - Simulated option-mask readback equal to this same card’s defect mask; no measured functional
+    result or capacity is predicted.
+experimentIds:
+  - ga100.experiment.compute-reported

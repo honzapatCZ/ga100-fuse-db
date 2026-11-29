@@ -1,0 +1,29 @@
+schemaVersion: 1
+id: ga100.claim.fbp_defective.otp432.red
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.ffcalc-hardrows
+  - ev.ahn-hard-fbp
+fieldId: ga100.fbp_defective
+confidence: reported
+location:
+  space: physical
+  macro: main
+  row: 27
+  bits:
+    lo: 16
+    hi: 27
+  relationship: redundant
+polarity: value
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: Reported GA100/CMP sample-derived mapping only; not a functional
+    guarantee or a universal factory value.
+conflictsWith: []
+note: "Upstream located status: sample-derived hard-row position.
+  Primary/redundant relationship is a source convention, not proof of
+  authoritative copy or physical health. No programming recipe."

@@ -1,0 +1,22 @@
+schemaVersion: 1
+id: ga100.reg.fbpa_disable
+architecture: ga100
+kind: register
+evidenceIds:
+  - ev.tools-fields
+name: NV_FUSE_OPT_FBPA_DISABLE
+aliases:
+  - fbpa_disable
+  - FBPA_DISABLE
+  - OPT_FBPA_DISABLE
+address: "0x00820368"
+width: 32
+access: null
+fields:
+  - name: DATA
+    bits:
+      lo: 0
+      hi: 23
+    fieldId: ga100.fbpa_disable
+    values: {}
+note: Observed register values do not establish functional behavior or physical fuse placement.

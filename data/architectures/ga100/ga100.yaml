@@ -1,0 +1,56 @@
+schemaVersion: 1
+id: ga100
+architecture: ga100
+kind: architecture
+evidenceIds:
+  - ev.blog-layout
+  - ev.wiki-boundary
+name: GA100
+skuIds:
+  - cmp170hx-8gb
+  - cmp170hx-10gb
+  - a100-80gb
+  - a100-40gb
+macros:
+  - id: main
+    name: Main OTP array
+    rows: 512
+    width: 32
+  - id: rir
+    name: RIR repair macro (separate address space)
+    rows: 8
+    width: 32
+chains:
+  - chain: 1
+    documentedBlocks:
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      - 16
+      - 17
+      - 19
+      - 20
+      - 21
+      - 23
+    note: Only blocks touched by sourced mappings are documented; total chain length unknown.
+  - chain: 2
+    documentedBlocks:
+      - 37
+      - 38
+      - 39
+      - 47
+      - 49
+    note: Only blocks touched by sourced mappings are documented; total chain length unknown.
+codec: ff16-v1
+ffStart: 222
+conservativeEnd: 486
+iffRegister: ga100.reg.iff_record
+notes: Do not infer 32 physical chains or 1024 blocks from codec bit capacity. RIR and IFF
+  instruction semantics are unsupported.

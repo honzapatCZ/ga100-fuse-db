@@ -1,0 +1,19 @@
+schemaVersion: 1
+id: ev.ffcalc-hardrows
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.ffcalc
+url: https://github.com/sayhellotojungle/cmp170hx-ffcalc/blob/8242bfef696aa92e759238778f9836e06f26ee7f/ffcalc/hardrows.py
+locator: "ffcalc/hardrows.py: HARD_FIELDS, _tpc_hard, coord, factory_words and
+  COPY_MISMATCH_ROWS"
+date: null
+author: sayhellotojungle
+supports: []
+refutes: []
+note: Locations are correlations across the reported sample set. Alias
+  assignments remain unresolved. Primary/even and redundant/odd are source
+  conventions; some factory pairs differ without indicating corruption. No
+  hard-row programming or RIR repair is enabled.
+originalLabel: located / alias / no-sample
+originId: origin.kate-ff

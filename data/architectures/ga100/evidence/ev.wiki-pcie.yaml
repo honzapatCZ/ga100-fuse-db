@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ev.wiki-pcie
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.cmp-wiki
+locator: "Chain 2: PCIe link speed"
+url: https://cmp.wiki/w/index.php?title=Fuse_reference:_every_field_and_how_to_compute_it&oldid=2596#Chain_2:_PCIe_link_speed
+date: null
+author: CMP Wiki contributors; darkmaniac7 lab notes
+supports: []
+refutes: []
+note: Lab summary identifies block 39 bit 9; ffcalc and original reports leave bits 1/9 coupled.
+  Preserve competing claims.
+originalLabel: Lab
+originId: origin.wiki-lab

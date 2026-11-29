@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: source.cmpglitch-catalog
+architecture: ga100
+kind: source
+evidenceIds: []
+title: Archived ga100vfi register-address catalog
+url: https://cmp.wiki/wiki/CMPGlitch_fuse_research_archive
+revision: "CMPGlitch-20261115-cmpwiki.zip; SHA-256 2ab2e92effeca688acf59cfc04ae587cf3d01f16795d50fcbdbeade13e4a5e76"
+retrievedAt: 2026-11-29
+author: Kate Land / original ga100vfi contributors; public archive curated by xPatrik
+license: Original catalog factual register addresses only; archive contains
+  mixed third-party material
+redistribution: Selected factual address entries only; no archive code or raw
+  card dumps redistributed.
+originId: origin.kate-ff

@@ -1,0 +1,22 @@
+schemaVersion: 1
+id: ga100.reg.pcie_gen3_disable
+architecture: ga100
+kind: register
+evidenceIds:
+  - ev.tools-pcie
+name: NV_FUSE_OPT_DISABLE_GEN3_SPEED
+aliases:
+  - pcie_gen3_disable
+  - DISABLE_GEN3_SPEED
+  - DISABLE_GEN3_SPEED
+address: "0x00820250"
+width: 32
+access: null
+fields:
+  - name: DATA
+    bits:
+      lo: 0
+      hi: 0
+    fieldId: ga100.pcie_gen3_disable
+    values: {}
+note: Observed register values do not establish functional behavior or physical fuse placement.

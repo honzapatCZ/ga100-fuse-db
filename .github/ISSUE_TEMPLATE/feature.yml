@@ -1,0 +1,22 @@
+name: Feature or usability request
+description: Explain a task that the app or contribution workflow could support better
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task and what is currently difficult or missing.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested behavior
+      description: Explain the result you need. A technical design is optional.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Related sources or alternatives
+      description: New hardware claims need primary sources and scope. Use the mapping or reproduction template when proposing a specific finding.

@@ -1,0 +1,44 @@
+schemaVersion: 1
+id: ga100.group.compute
+architecture: ga100
+kind: group
+evidenceIds:
+  - ev.pico-fields
+name: Compute floorsweep
+fieldIds:
+  - ga100.gpc_disable
+  - ga100.pes_disable
+  - ga100.tpc_gpc0_disable
+  - ga100.tpc_gpc1_disable
+  - ga100.tpc_gpc2_disable
+  - ga100.tpc_gpc3_disable
+  - ga100.tpc_gpc4_disable
+  - ga100.tpc_gpc5_disable
+  - ga100.tpc_gpc6_disable
+  - ga100.tpc_gpc7_disable
+claimIds:
+  - ga100.claim.gpc_disable.chain
+  - ga100.claim.gpc_disable.register
+  - ga100.claim.pes_disable.chain
+  - ga100.claim.pes_disable.register
+  - ga100.claim.tpc_gpc0_disable.chain
+  - ga100.claim.tpc_gpc0_disable.register
+  - ga100.claim.tpc_gpc1_disable.chain
+  - ga100.claim.tpc_gpc1_disable.register
+  - ga100.claim.tpc_gpc2_disable.chain
+  - ga100.claim.tpc_gpc2_disable.register
+  - ga100.claim.tpc_gpc3_disable.chain
+  - ga100.claim.tpc_gpc3_disable.register
+  - ga100.claim.tpc_gpc4_disable.chain
+  - ga100.claim.tpc_gpc4_disable.register
+  - ga100.claim.tpc_gpc5_disable.chain
+  - ga100.claim.tpc_gpc5_disable.register
+  - ga100.claim.tpc_gpc6_disable.chain
+  - ga100.claim.tpc_gpc6_disable.register
+  - ga100.claim.tpc_gpc7_disable.chain
+  - ga100.claim.tpc_gpc7_disable.register
+tags:
+  - compute
+  - ga100
+  - evidence
+semantics: TPC/PES prerequisites and runtime floorsweep must be checked before enabling GPCs.

@@ -1,0 +1,21 @@
+schemaVersion: 1
+id: ga100.group.nvlink
+architecture: ga100
+kind: group
+evidenceIds:
+  - ev.wiki-nvlink-review
+  - ev.tools-fields
+name: NVLink mask and board prerequisites
+fieldIds:
+  - ga100.nvlink_disable
+  - ga100.nvlink_defective
+claimIds:
+  - ga100.claim.nvlink_disable.chain
+  - ga100.claim.nvlink_disable.register
+  - ga100.claim.nvlink_defective.register
+tags:
+  - nvlink
+  - connectivity
+  - defect-masks
+semantics: Target the card-specific defect mask only. Link training additionally depends on external
+  board/clock/bridge/software context.

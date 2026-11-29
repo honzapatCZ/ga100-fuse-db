@@ -1,0 +1,21 @@
+schemaVersion: 1
+id: ga100.claim.tpc_gpc3_defective.otp-unknown
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.ffcalc-hardrows
+fieldId: ga100.tpc_gpc3_defective
+confidence: unknown
+location: null
+polarity: unknown
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: Reported GA100/CMP sample-derived mapping only; not a functional
+    guarantee or a universal factory value.
+conflictsWith: []
+note: "Upstream no-sample status: zero in every available sample, so no physical
+  offset is discriminated. A captured zero register value does not locate its
+  OTP cells."

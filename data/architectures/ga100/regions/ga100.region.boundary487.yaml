@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ga100.region.boundary487
+architecture: ga100
+kind: region
+evidenceIds:
+  - ev.blog-layout
+  - ev.wiki-boundary
+name: boundary487
+macro: main
+start: 487
+end: 487
+classification: disputed
+layout: source-dependent
+note: Blog FF extends through 487; its IFF description overlaps 487. Wiki separates this row; pinned
+  ffcalc now includes it.

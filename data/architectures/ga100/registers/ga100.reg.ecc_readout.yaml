@@ -1,0 +1,21 @@
+schemaVersion: 1
+id: ga100.reg.ecc_readout
+architecture: ga100
+kind: register
+evidenceIds:
+  - ev.nvidia-header
+name: NV_FUSE_FEATURE_READOUT
+aliases:
+  - ecc_readout
+  - NV_FUSE_FEATURE_READOUT
+address: "0x00823814"
+width: 32
+access: null
+fields:
+  - name: DATA
+    bits:
+      lo: 0
+      hi: 31
+    fieldId: null
+    values: {}
+note: Observed register values do not establish functional behavior or physical fuse placement.

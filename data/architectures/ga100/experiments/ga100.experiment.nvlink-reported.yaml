@@ -1,0 +1,30 @@
+schemaVersion: 1
+id: ga100.experiment.nvlink-reported
+architecture: ga100
+kind: experiment
+evidenceIds:
+  - ev.blog-nvlink
+  - ev.wiki-nvlink-review
+testerId: tester.kate-land
+originId: origin.kate-nvlink
+cardIds: []
+snapshotIds: []
+fieldIds:
+  - ga100.nvlink_disable
+scope:
+  skuIds:
+    - cmp170hx-8gb
+  board: null
+  firmware: null
+  driver: null
+  conditions: CMP 170HX 8GB; cold card-specific observations and a complete, unambiguous FF region. No
+    health or functional outcome is inferred.
+conditions: Original report shows two 8GB cards with NV12 topology and external board/software
+  context. No universal bridge, bandwidth or firmware result asserted.
+before: null
+after: null
+testKind: functional
+functionalTest: Reported trained NVLink topology; performance and readiness of an imported card remain unknown.
+outcome: reported_working
+comparableKey: nvlink-reported-scope
+independent: true

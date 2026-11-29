@@ -1,0 +1,28 @@
+schemaVersion: 1
+id: ga100.recipe.remapper
+architecture: ga100
+kind: recipe
+evidenceIds:
+  - ev.pico-fpf
+improvementId: ga100.improve.remapper
+title: Reported primary/redundant row-remapper pair
+mechanism: FPF
+scope:
+  skuIds:
+    - cmp170hx-8gb
+  board: null
+  firmware: null
+  driver: null
+  conditions: CMP 170HX 8GB only; matching captured baseline required.
+preconditions: []
+operations:
+  - op: fpf_set
+    claimId: ga100.claim.remapper.row48
+    value: "0x00000001"
+  - op: fpf_set
+    claimId: ga100.claim.remapper.row49
+    value: "0x00000001"
+risk: UNVERIFIED upstream. Engine supports these coordinates but policy blocks proposed changes.
+expectedEffects:
+  - Functional outcome unknown.
+experimentIds: []

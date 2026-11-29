@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ga100.boot_gen3_disable
+architecture: ga100
+kind: field
+evidenceIds: []
+name: PCIE_BOOT_GEN3_DISABLE
+aliases:
+  - boot_gen3_disable
+  - NV_FUSE_OPT_PCIE_BOOT_GEN3_DISABLE
+category: connectivity.pcie
+description: PCIE_BOOT_GEN3_DISABLE option; keep this field distinct from defective and runtime status masks.
+tags:
+  - connectivity
+  - set-disables
+unknowns:
+  - No universal physical row assignment is inferred from this logical mapping.

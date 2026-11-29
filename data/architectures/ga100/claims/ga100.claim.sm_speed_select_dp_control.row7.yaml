@@ -1,0 +1,27 @@
+schemaVersion: 1
+id: ga100.claim.sm_speed_select_dp_control.row7
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.allspark-columns
+fieldId: ga100.sm_speed_select_dp_control
+confidence: reported
+location:
+  space: physical
+  macro: main
+  row: 7
+  bits:
+    lo: 27
+    hi: 27
+  relationship: redundant
+polarity: unknown
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: Reported GA100/CMP sample-derived mapping only; not a functional
+    guarantee or a universal factory value.
+conflictsWith: []
+note: Source calls this an undo control; do not conflate it with a normal enable
+  bit or SM_SPEED_SELECT_DP shadow value. Mapping only; no programming recipe.

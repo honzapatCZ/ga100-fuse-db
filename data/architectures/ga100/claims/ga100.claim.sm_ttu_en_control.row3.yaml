@@ -1,0 +1,29 @@
+schemaVersion: 1
+id: ga100.claim.sm_ttu_en_control.row3
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.allspark-columns
+  - ev.pico-fpf
+fieldId: ga100.sm_ttu_en_control
+confidence: reported
+location:
+  space: physical
+  macro: main
+  row: 3
+  bits:
+    lo: 21
+    hi: 21
+  relationship: redundant
+polarity: unknown
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: Reported GA100/CMP sample-derived mapping only; not a functional
+    guarantee or a universal factory value.
+conflictsWith: []
+note: Pico calls this SM_TTU_EN_CONTROL; Allspark describes FEATURE_READOUT bit
+  9 clearing/poison. Semantic equivalence and permanent PLM effects remain
+  unproven. Mapping only; no programming recipe.

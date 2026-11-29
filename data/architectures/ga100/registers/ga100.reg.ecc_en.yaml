@@ -1,0 +1,21 @@
+schemaVersion: 1
+id: ga100.reg.ecc_en
+architecture: ga100
+kind: register
+evidenceIds:
+  - ev.wiki-ecc
+name: NV_FUSE_OPT_ECC_EN
+aliases:
+  - ecc_en
+  - ECC_EN
+address: "0x00820228"
+width: 32
+access: null
+fields:
+  - name: DATA
+    bits:
+      lo: 0
+      hi: 0
+    fieldId: ga100.ecc_en
+    values: {}
+note: Observed register values do not establish functional behavior or physical fuse placement.

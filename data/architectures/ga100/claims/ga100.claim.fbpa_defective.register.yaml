@@ -1,0 +1,23 @@
+schemaVersion: 1
+id: ga100.claim.fbpa_defective.register
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.pico-fields
+fieldId: ga100.fbpa_defective
+confidence: reported
+location:
+  space: register
+  registerId: ga100.reg.fbpa_defective
+  bits:
+    lo: 0
+    hi: 23
+polarity: value
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: No functional guarantee; mapping scope only.
+conflictsWith: []
+note: Logical chain location is independent of MMIO and physical row coordinates.

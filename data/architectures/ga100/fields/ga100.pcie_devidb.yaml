@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ga100.pcie_devidb
+architecture: ga100
+kind: field
+evidenceIds: []
+name: PCIE_DEVIDB
+aliases:
+  - pcie_devidb
+  - NV_FUSE_OPT_PCIE_DEVIDB
+category: identity
+description: PCIE_DEVIDB option; keep this field distinct from defective and runtime status masks.
+tags:
+  - identity
+  - research
+unknowns:
+  - No universal physical row assignment is inferred from this logical mapping.

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ga100.tpc_gpc0_defective
+architecture: ga100
+kind: field
+evidenceIds: []
+name: TPC_GPC0_DEFECTIVE
+aliases:
+  - tpc_gpc0_defective
+  - NV_FUSE_OPT_TPC_GPC0_DEFECTIVE
+category: defect
+description: Card-specific TPC_GPC0 defect observation. Never substitute another card's mask.
+tags:
+  - defect
+  - research
+unknowns: []

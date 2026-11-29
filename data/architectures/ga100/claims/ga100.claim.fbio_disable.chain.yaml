@@ -1,0 +1,24 @@
+schemaVersion: 1
+id: ga100.claim.fbio_disable.chain
+architecture: ga100
+kind: claim
+evidenceIds:
+  - ev.blog-fields
+  - ev.tools-fields
+fieldId: ga100.fbio_disable
+confidence: inferred
+location:
+  space: chain
+  chain: 1
+  bits:
+    lo: 83
+    hi: 106
+polarity: set_disables
+scope:
+  skuIds: []
+  board: null
+  firmware: null
+  driver: null
+  conditions: No functional guarantee; mapping scope only.
+conflictsWith: []
+note: Logical chain location is independent of MMIO and physical row coordinates.

@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ev.wiki-constraints-review
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.wiki-constraints
+locator: "Unlock_without_bricking: Which path your card is on; Two fuse systems; Where the FF rows
+  start and end; SBFE, not DSOV alone, opens the FF rows"
+url: https://cmp.wiki/w/index.php?title=Unlock_without_bricking&oldid=2674
+date: null
+author: CMP Wiki contributors
+supports: []
+refutes: []
+note: Matched partition masks, defective-unit protection and full baseline preservation are required.
+originalLabel: See original per-entry Lab / Upstream / Community labels
+originId: origin.wiki-lab

@@ -1,0 +1,21 @@
+schemaVersion: 1
+id: ev.ahn-hard-fbp
+architecture: ga100
+kind: evidence
+evidenceIds: []
+sourceId: source.ga100-fuse-re
+url: https://github.com/ahnguyen17/ga100-fuse-re/blob/74dfb1666e35d87c9460c99c8d209330700a5aee/artifacts/ga100-ff-decode-report.md#L43-L53
+locator: "artifacts/ga100-ff-decode-report.md: section 2, physical source table
+  and empirical anchor limits"
+date: null
+author: ahnguyen17
+supports: []
+refutes: []
+note: Two supplied card observations match hard rows 26/27 bits 16–27 to
+  FBP_DEFECTIVE with differing multibit values. This is numeric mapping
+  evidence, not a functional intervention or official wiring schema.
+  The two-card rig used an ASUS Z10PE-D8 WS, Hynix 8GB and Samsung 10GB
+  CMP cards, cmpunlocker and nvidia-open 610.43.03; this is not a broad
+  compatibility survey or an independently reproduced functional test.
+originalLabel: empirical anchor; causality not proven
+originId: origin.ahn-fuse-re
