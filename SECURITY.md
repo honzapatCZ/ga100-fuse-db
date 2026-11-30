@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-This project is pre-1.0. Security fixes target the current `main` branch and the latest published release. Older releases and deployed copies may need rebuilding from updated sources; separate maintenance branches are not currently supported.
+This project is pre-1.0. Security fixes target the default branch and the latest published release. Older releases and deployed copies may need rebuilding from updated sources; separate maintenance branches are not currently supported.
 
 ## Reporting a vulnerability
 

@@ -25,8 +25,8 @@ Project-authored fictional capture fixtures are the explicit CC0-1.0 exception a
 These are GitHub administrative settings, not settings that local files can enable:
 
 1. Enable private vulnerability reporting and publish a monitored private contact if one is available. Update the security/conduct policies when a reporting channel changes.
-2. Protect `main` with pull-request review and the validation job as a required status check. Avoid force-pushes and deletion. Where practical, require review for workflow, schema and recommendation-policy changes. Add CODEOWNERS only when real maintainers or teams can be named.
-3. Use GitHub Actions for Pages and restrict the `github-pages` deployment environment to trusted `main`. Grant deployment approval to actual maintainers if appropriate. PR workflows must remain read-only, without deployment secrets or `pull_request_target` execution of contributor code.
+2. Protect the default branch (`master` in this repository) with pull-request review and the validation job as a required status check. Avoid force-pushes and deletion. Where practical, require review for workflow, schema and recommendation-policy changes. Add CODEOWNERS only when real maintainers or teams can be named.
+3. Use GitHub Actions for Pages and restrict the `github-pages` deployment environment to the trusted deployment branch (`master` here). Grant deployment approval to actual maintainers if appropriate. PR workflows must remain read-only, without deployment secrets or `pull_request_target` execution of contributor code.
 4. Enable Dependabot alerts and review its npm/Actions update PRs. Updates still require CI and review; this repository does not auto-merge them.
 
 ## Releases

@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { Activity, ArrowRight, ArrowUpCircle, Ban, BookOpen, Boxes, CheckCircle2, ChevronRight, CircleHelp, Cpu, Database as DatabaseIcon, Download, ExternalLink, FileCode2, FlaskConical, GitCompareArrows, GitPullRequest, Grid2X2, Info, Layers, Moon, Search, ShieldCheck, Sun, Upload, X } from 'lucide-react';
+import { Activity, ArrowRight, ArrowUpCircle, Ban, BookOpen, Boxes, CheckCircle2, ChevronRight, CircleHelp, Cpu, Database as DatabaseIcon, Download, ExternalLink, FileCode2, FlaskConical, Github, GitCompareArrows, GitPullRequest, Grid2X2, Info, Layers, Moon, Search, ShieldCheck, Sun, Upload, X } from 'lucide-react';
 import { stringify } from 'yaml';
 import rawDatabase from './generated/database.json';
 import { byKind, entitySchema, hex, type Database, type Entity, type OfKind } from './domain/schema';
@@ -13,6 +13,7 @@ import './style.css';
 
 const db = rawDatabase as unknown as Database & { paths: Record<string, string> };
 const base = import.meta.env.BASE_URL;
+const repositoryURL=import.meta.env.VITE_REPOSITORY_URL||'https://github.com/honzapatCZ/ga100-fuse-db';
 const nav = [
   ['overview','Overview',DatabaseIcon],['chains','Logical chains',Layers],['physical','Physical fuses',Grid2X2],['registers','Registers',FileCode2],['features','Features & groups',Boxes],
   ['compare','Compare dumps',GitCompareArrows],['improve','Improvement planner',Activity],['cards','Card catalog',Cpu],['research','Research & evidence',FlaskConical],['sources','Sources',BookOpen],['data','Data & contribute',GitPullRequest],
@@ -79,7 +80,7 @@ function App() {
   return <div className="app-shell">
     <aside className="sidebar"><a className="brand" href="#/" aria-label="FuseDB home"><span className="brand-icon brand-mark"><img src={`${base}brand/mark.svg`} alt="" width="40" height="40"/></span><span>FuseDB<small>OPEN HARDWARE RESEARCH</small></span></a>
       <label className="arch-label">Architecture<select value={architecture} onChange={e=>location.hash=routeFor(section==='entity'?'overview':section,e.target.value)}>{byKind(db,'architecture').map(a=><option key={a.id} value={a.id}>{a.name}</option>)}</select></label>
-      <nav aria-label="Primary navigation">{nav.map(([id,text,Icon],i)=><React.Fragment key={id}>{[1,5,9].includes(i)&&<div className="nav-separator"/>}<a href={routeFor(id,architecture)} className={section===id?'active':''}><Icon size={17}/><span>{text}</span>{section===id&&<ChevronRight size={14}/>}</a></React.Fragment>)}</nav>
+      <nav aria-label="Primary navigation">{nav.map(([id,text,Icon],i)=><React.Fragment key={id}>{[1,5,9].includes(i)&&<div className="nav-separator"/>}<a href={routeFor(id,architecture)} className={section===id?'active':''}><Icon size={17}/><span>{text}</span>{section===id&&<ChevronRight size={14}/>}</a></React.Fragment>)}<a href={repositoryURL} target="_blank" rel="noopener noreferrer"><Github size={17}/><span>GitHub repository</span><ExternalLink size={12}/></a></nav>
       <div className="sidebar-footer"><span className="online-dot"/> Static · browser-local analysis<p>Dataset {db.version} · schema {db.schemaVersion}</p><code title={build}>commit {build.slice(0,12)}</code></div>
     </aside>
     <div className="workspace"><header className="topbar"><div className="breadcrumb"><span>{arch.name}</span><ChevronRight size={13}/><span>{title}</span></div><div className="top-actions"><button onClick={()=>setDecimal(!decimal)} aria-label="Toggle hexadecimal and decimal coordinates">{decimal?'DEC':'HEX'}</button><button onClick={()=>setTheme(theme==='dark'?'light':'dark')} aria-label="Toggle theme">{theme==='dark'?<Sun size={17}/>:<Moon size={17}/>}</button><a href={routeFor('data')} className="contribute">Contribute <GitPullRequest size={14}/></a></div></header>
@@ -363,7 +364,7 @@ function EntityDetail({entity:e,s}:{entity:Entity;s?:Snapshot}) {
   const claims=e.kind==='field'?byKind(db,'claim').filter(c=>c.fieldId===e.id):e.kind==='group'?byKind(db,'claim').filter(c=>e.claimIds.includes(c.id)):e.kind==='register'?byKind(db,'claim').filter(c=>c.location?.space==='register'&&c.location.registerId===e.id):[];
   const github=import.meta.env.VITE_REPOSITORY_URL as string | undefined;
   return <section className="panel entity-detail"><div className="panel-head"><div className="inline"><Badge value={e.kind}/><code>{e.id}</code></div><a href={`${base}${db.paths[e.id]}`} download>Canonical YAML <Download size={14}/></a></div><div className="panel-body">
-    {github?<a href={`${github}/edit/main/${db.paths[e.id]}`} target="_blank" rel="noreferrer">Edit on GitHub <ExternalLink size={13}/></a>:<a href={`${base}CONTRIBUTING.md`} target="_blank" rel="noreferrer">Edit {db.paths[e.id]} in your GitHub fork</a>}
+    {github?<a href={`${github}/edit/${encodeURIComponent(import.meta.env.VITE_REPOSITORY_BRANCH||'master')}/${db.paths[e.id]}`} target="_blank" rel="noreferrer">Edit on GitHub <ExternalLink size={13}/></a>:<a href={`${base}CONTRIBUTING.md`} target="_blank" rel="noreferrer">Edit {db.paths[e.id]} in your GitHub fork</a>}
     {'description'in e&&<p>{e.description}</p>}{'note'in e&&<p>{e.note}</p>}{'notes'in e&&<p>{e.notes}</p>}
     {e.kind==='claim'&&<ClaimView claim={e} s={s}/>}
     {e.kind==='record_pattern'&&<RecordPattern pattern={e} s={s}/>}

@@ -31,9 +31,9 @@ The normalized database uses a content SHA-256 revision to stay reproducible bef
 
 ## Static deployment
 
-Push to a GitHub repository, set Pages **Source: GitHub Actions**, then run the `Deploy Pages` workflow (push to `main` or manual dispatch). Only merged `main` can deploy. Pull requests have no publishing secrets or write permissions and generate a downloadable validation report artifact.
+In this repository, push to `master`, set Pages **Source: GitHub Actions**, then run the `Deploy Pages` workflow (push or manual dispatch). Only `master` can deploy. Pull requests have no publishing secrets or write permissions and generate a downloadable validation report artifact. If a fork uses a different default branch, update the workflow push filters and deployment conditions to match it.
 
-The workflow sets `VITE_REPOSITORY_URL` from the repository identity, enabling every detail page's **Edit on GitHub** link. For another host, set this environment variable to your GitHub repository URL before building and serve `dist/`. Without a known repository, detail pages show the exact YAML path and contribution guide. Publishing a live URL requires a destination repository and is not performed by local builds.
+The workflow sets `VITE_REPOSITORY_URL` from the repository identity and `VITE_REPOSITORY_BRANCH` from its default branch, enabling every detail page's **Edit on GitHub** link. For another host, set these environment variables to your GitHub repository URL and branch before building and serve `dist/`. The local fallback branch is `master`. Without a known repository, detail pages show the exact YAML path and contribution guide. Publishing a live URL requires a destination repository and is not performed by local builds.
 
 
 ## Branding assets

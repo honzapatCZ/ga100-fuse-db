@@ -8,7 +8,7 @@ An open community reference for **GA100 and CMP 170HX**. Explore fuses and regis
 
 Your captures stay in your browser. No account, upload service or hardware connection is required.
 
-**[Get started](#get-started)** · **[Analyze a card](#analyze-a-card)** · **[Browse the data](data/architectures/ga100)** · **[Contribute](CONTRIBUTING.md)**
+**[Open FuseDB](https://honzapatcz.github.io/ga100-fuse-db/)** · **[Analyze a card](#analyze-a-card)** · **[Run locally](#get-started)** · **[Browse the data](data/architectures/ga100)** · **[Contribute](CONTRIBUTING.md)**
 
 ## What can I do with it?
 
